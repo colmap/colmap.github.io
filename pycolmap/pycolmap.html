@@ -47,7 +47,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="../_static/documentation_options.js?v=d4d4e513"></script>
+    <script src="../_static/documentation_options.js?v=cd9c8871"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -64,7 +64,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | deef5eb (2026-11-27)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 6e44967 (2026-11-30)" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -2141,14 +2141,22 @@
 
 <dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.Rig.add_ref_sensor">
-<span class="sig-name descname"><span class="pre">add_ref_sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rig" title="pycolmap.Rig"><span class="pre">pycolmap.Rig</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">arg0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.sensor_t" title="pycolmap.sensor_t"><span class="pre">pycolmap.sensor_t</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.Rig.add_ref_sensor" title="Link to this definition">#</a></dt>
-<dd><p>sensor_idAdd reference sensor.</p>
+<span class="sig-name descname"><span class="pre">add_ref_sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rig" title="pycolmap.Rig"><span class="pre">pycolmap.Rig</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">sensor_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.sensor_t" title="pycolmap.sensor_t"><span class="pre">pycolmap.sensor_t</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.Rig.add_ref_sensor" title="Link to this definition">#</a></dt>
+<dd><p>Add reference sensor.</p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.Rig.add_sensor">
-<span class="sig-name descname"><span class="pre">add_sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rig" title="pycolmap.Rig"><span class="pre">pycolmap.Rig</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">arg0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.sensor_t" title="pycolmap.sensor_t"><span class="pre">pycolmap.sensor_t</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">arg1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rigid3d" title="pycolmap.Rigid3d"><span class="pre">pycolmap.Rigid3d</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.Rig.add_sensor" title="Link to this definition">#</a></dt>
-<dd><p>sensor_idAdd non-reference sensor.</p>
+<span class="sig-name descname"><span class="pre">add_sensor</span></span><span class="sig-paren">(</span>
+
+<dl>
+<dd><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rig" title="pycolmap.Rig"><span class="pre">pycolmap.Rig</span></a></span></em>,</dd>
+<dd><em class="sig-param"><span class="n"><span class="pre">sensor_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.sensor_t" title="pycolmap.sensor_t"><span class="pre">pycolmap.sensor_t</span></a></span></em>,</dd>
+<dd><em class="sig-param"><span class="n"><span class="pre">sensor_from_rig</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Rigid3d" title="pycolmap.Rigid3d"><span class="pre">pycolmap.Rigid3d</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>,</dd>
+</dl>
+
+<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.Rig.add_sensor" title="Link to this definition">#</a></dt>
+<dd><p>Add non-reference sensor.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -9012,7 +9020,14 @@ are part of a 3D point track. (int, default: 0)</p>
 <dd><dl class="py property">
 <dt class="sig sig-object py" id="pycolmap.CeresBundleAdjuster.problem">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">problem</span></span><a class="headerlink" href="#pycolmap.CeresBundleAdjuster.problem" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Underlying Ceres Problem. When <cite>normalized_from_metric</cite> is not None, residuals are constructed in that internally normalized frame while <cite>reconstruction</cite> holds metric parameter values outside <cite>solve()</cite>; custom residuals must map metric constants with <cite>normalized_from_metric</cite>, and <cite>problem</cite> must not be solved directly on metric parameters or passed to <cite>estimate_ba_covariance_from_problem</cite>.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.CeresBundleAdjuster.normalized_from_metric">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">normalized_from_metric</span></span><a class="headerlink" href="#pycolmap.CeresBundleAdjuster.normalized_from_metric" title="Link to this definition">#</a></dt>
+<dd><p>Similarity transform from metric reconstruction coordinates to the internal normalized solver frame when metric priors are active, or None otherwise.</p>
+</dd></dl>
 
 </dd></dl>
 
@@ -9135,7 +9150,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="pycolmap.ExperimentalPoseParam.cam_from_world">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">cam_from_world</span></span><a class="headerlink" href="#pycolmap.ExperimentalPoseParam.cam_from_world" title="Link to this definition">#</a></dt>
-<dd><p>(NoneType, default: None)</p>
+<dd><p>Pose parameter block [qx, qy, qz, qw, tx, ty, tz]. The input must be a contiguous float64 array and remain alive while covariance is estimated. (NoneType, default: None)</p>
 </dd></dl>
 
 <dl class="py method">
@@ -9225,7 +9240,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Annotated</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.typing.NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float64</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'[m,</span> <span class="pre">n]'</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.BACovariance.get_cam_cov_from_world" title="Link to this definition">#</a></dt>
-<dd><p>Tangent space covariance in the order [rotation, translation]. If some dimensions are kept constant, the respective rows/columns are omitted. Returns null if image is not a variable in the problem.</p>
+<dd><p>Covariance in the problem’s tangent coordinates, ordered [rotation, translation]. The standard COLMAP pose manifold uses Ceres’ left quaternion half-angle increments and additive translation. Constant dimensions are omitted. Returns null if the image is not a variable in the problem.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -9239,7 +9254,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Annotated</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.typing.NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float64</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'[m,</span> <span class="pre">n]'</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.BACovariance.get_cam_cross_cov_from_world" title="Link to this definition">#</a></dt>
-<dd><p>Tangent space covariance in the order [rotation, translation]. If some dimensions are kept constant, the respective rows/columns are omitted. Returns null if image is not a variable in the problem.</p>
+<dd><p>Covariance in the problem’s tangent coordinates, ordered [rotation, translation]. The standard COLMAP pose manifold uses Ceres’ left quaternion half-angle increments and additive translation. Constant dimensions are omitted. Returns null if an image is not a variable in the problem.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -9255,7 +9270,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Annotated</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.typing.NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float64</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'[m,</span> <span class="pre">n]'</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.BACovariance.get_cam2_cov_from_cam1" title="Link to this definition">#</a></dt>
-<dd><p>Get relative pose covariance in the order [rotation, translation]. This function returns null if some dimensions are kept constant for either of the two poses. This does not mean that one cannot get relative pose covariance for such case, but requires custom logic to fill in zero block in the covariance matrix.</p>
+<dd><p>Relative pose covariance in left SE(3) tangent coordinates, ordered [full-angle rotation, translation]. Both poses must use EigenQuaternionManifold x EuclideanManifold&lt;3&gt;. Returns null if either pose is fixed or partially fixed.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -9268,7 +9283,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Annotated</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.typing.NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float64</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'[m,</span> <span class="pre">n]'</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.BACovariance.get_other_params_cov" title="Link to this definition">#</a></dt>
-<dd><p>Tangent space covariance for any variable parameter block in the problem. If some dimensions are kept constant, the respective rows/columns are omitted. Returns null if parameter block not a variable in the problem.</p>
+<dd><p>Tangent space covariance for any variable parameter block in the problem. If some dimensions are kept constant, the respective rows/columns are omitted. Returns null if parameter block not a variable in the problem or other-parameter covariance was not requested.</p>
 </dd></dl>
 
 </dd></dl>
@@ -9284,7 +9299,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.BACovariance" title="pycolmap.BACovariance"><span class="pre">pycolmap.BACovariance</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_ba_covariance" title="Link to this definition">#</a></dt>
-<dd><p>Computes covariances for the parameters in a bundle adjustment problem. It is important that the problem has a structure suitable for solving using the Schur complement trick. This is the case for the standard configuration of bundle adjustment problems, but be careful if you modify the underlying problem with custom residuals. The problem must have a fixed gauge (e.g., via constant poses/points) so that the Schur complement is full-rank. Returns None if the estimation was not successful.</p>
+<dd><p>Computes covariances for the parameters in a bundle adjustment problem. It is important that the problem has a structure suitable for solving using the Schur complement trick. This is the case for the standard configuration of bundle adjustment problems, but be careful if you modify the underlying problem with custom residuals. The problem must have a fixed gauge (e.g., via constant poses/points) so that the Schur complement is full-rank. Bundle adjusters with metric-scale priors are not supported because their residuals use an internally normalized coordinate frame while reconstruction holds metric parameter values. Returns None if the estimation was not successful.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -9298,7 +9313,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.BACovariance" title="pycolmap.BACovariance"><span class="pre">pycolmap.BACovariance</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_ba_covariance_from_problem" title="Link to this definition">#</a></dt>
-<dd><p>Computes covariances for the parameters in a bundle adjustment problem. It is important that the problem has a structure suitable for solving using the Schur complement trick. This is the case for the standard configuration of bundle adjustment problems, but be careful if you modify the underlying problem with custom residuals. The problem must have a fixed gauge (e.g., via constant poses/points) so that the Schur complement is full-rank. Returns None if the estimation was not successful.</p>
+<dd><p>Computes covariances for the parameters in a bundle adjustment problem. It is important that the problem has a structure suitable for solving using the Schur complement trick. This is the case for the standard configuration of bundle adjustment problems, but be careful if you modify the underlying problem with custom residuals. The problem must have a fixed gauge (e.g., via constant poses/points) so that the Schur complement is full-rank. Problems obtained from a bundle adjuster whose <cite>normalized_from_metric</cite> is not None yield incorrect results; this is not checked. Returns None if the estimation was not successful.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -9498,7 +9513,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <dd><em class="sig-param"><span class="n"><span class="pre">estimation_options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.RANSACOptions" title="pycolmap.RANSACOptions"><span class="pre">pycolmap.RANSACOptions</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">RANSACOptions()</span></span></em>,</dd>
 </dl>
 
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.Rigid3d" title="pycolmap.Rigid3d"><span class="pre">pycolmap.Rigid3d</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_rigid3d_robust" title="Link to this definition">#</a></dt>
+<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_rigid3d_robust" title="Link to this definition">#</a></dt>
 <dd><p>Robustly estimate the 3D rigid transform tgt_from_src using LO-RANSAC.</p>
 </dd></dl>
 
@@ -9525,7 +9540,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <dd><em class="sig-param"><span class="n"><span class="pre">estimation_options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.RANSACOptions" title="pycolmap.RANSACOptions"><span class="pre">pycolmap.RANSACOptions</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">RANSACOptions()</span></span></em>,</dd>
 </dl>
 
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.Sim3d" title="pycolmap.Sim3d"><span class="pre">pycolmap.Sim3d</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_sim3d_robust" title="Link to this definition">#</a></dt>
+<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_sim3d_robust" title="Link to this definition">#</a></dt>
 <dd><p>Robustly estimate the 3D similarity transform tgt_from_src using LO-RANSAC.</p>
 </dd></dl>
 
@@ -10836,9 +10851,13 @@ are part of a 3D point track. (int, default: 0)</p>
 <span class="sig-name descname"><span class="pre">query</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.VisualIndex.query" title="Link to this definition">#</a></dt>
 <dd><p>Overloaded function.</p>
 <ol class="arabic simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">query(self:</span> <span class="pre">pycolmap.VisualIndex,</span> <span class="pre">arg0:</span> <span class="pre">pycolmap.VisualIndex.QueryOptions,</span> <span class="pre">arg1:</span> <span class="pre">pycolmap.FeatureDescriptorsFloat,</span> <span class="pre">arg2:</span> <span class="pre">collections.abc.Sequence[pycolmap.ImageScore])</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">query(self:</span> <span class="pre">pycolmap.VisualIndex,</span> <span class="pre">arg0:</span> <span class="pre">pycolmap.VisualIndex.QueryOptions,</span> <span class="pre">arg1:</span> <span class="pre">pycolmap.FeatureKeypoints,</span> <span class="pre">arg2:</span> <span class="pre">pycolmap.FeatureDescriptorsFloat,</span> <span class="pre">arg3:</span> <span class="pre">collections.abc.Sequence[pycolmap.ImageScore])</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">query(self:</span> <span class="pre">pycolmap.VisualIndex,</span> <span class="pre">options:</span> <span class="pre">pycolmap.VisualIndex.QueryOptions,</span> <span class="pre">descriptors:</span> <span class="pre">pycolmap.FeatureDescriptorsFloat)</span> <span class="pre">→</span> <span class="pre">list[pycolmap.ImageScore]</span></code></p></li>
 </ol>
+<p>Return the most similar images and their retrieval scores.</p>
+<ol class="arabic simple" start="2">
+<li><p><code class="docutils literal notranslate"><span class="pre">query(self:</span> <span class="pre">pycolmap.VisualIndex,</span> <span class="pre">options:</span> <span class="pre">pycolmap.VisualIndex.QueryOptions,</span> <span class="pre">keypoints:</span> <span class="pre">pycolmap.FeatureKeypoints,</span> <span class="pre">descriptors:</span> <span class="pre">pycolmap.FeatureDescriptorsFloat)</span> <span class="pre">→</span> <span class="pre">list[pycolmap.ImageScore]</span></code></p></li>
+</ol>
+<p>Return the most similar images, optionally with spatial verification.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -16556,6 +16575,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresBundleAdjuster"><code class="docutils literal notranslate"><span class="pre">CeresBundleAdjuster</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresBundleAdjuster.problem"><code class="docutils literal notranslate"><span class="pre">CeresBundleAdjuster.problem</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresBundleAdjuster.normalized_from_metric"><code class="docutils literal notranslate"><span class="pre">CeresBundleAdjuster.normalized_from_metric</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.create_default_bundle_adjuster"><code class="docutils literal notranslate"><span class="pre">create_default_bundle_adjuster()</span></code></a></li>
@@ -17542,7 +17562,7 @@ are part of a 3D point track. (int, default: 0)</p>
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | deef5eb (2026-11-27)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 6e44967 (2026-11-30)</p></div>
       
     </div>
   
