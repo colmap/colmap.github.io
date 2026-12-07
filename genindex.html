@@ -39,7 +39,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=e1372d6c"></script>
+    <script src="_static/documentation_options.js?v=25ef32f8"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -54,7 +54,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 8636cd0 (2026-12-01)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | a7751f6 (2026-12-08)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -920,14 +920,14 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.ba_use_gpu">ba_use_gpu (pycolmap.IncrementalPipelineOptions property)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.backend">backend (pycolmap.BundleAdjustmentOptions property)</a>
 
       <ul>
         <li><a href="pycolmap/pycolmap.html#pycolmap.RotationEstimatorOptions.backend">(pycolmap.RotationEstimatorOptions property)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BACovariance">BACovariance (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BACovarianceOptions">BACovarianceOptions (class in pycolmap)</a>
@@ -993,6 +993,10 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig">BundleAdjustmentConfig (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions">BundleAdjustmentOptions (class in pycolmap)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions">BundleAdjustmentPosePriorOptions (class in pycolmap)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPriors">BundleAdjustmentPriors (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary">BundleAdjustmentSummary (class in pycolmap)</a>
 </li>
@@ -1155,6 +1159,8 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.check">check() (pycolmap.BundleAdjustmentOptions method)</a>
 
       <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.check">(pycolmap.BundleAdjustmentPosePriorOptions method)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CeresBundleAdjustmentOptions.check">(pycolmap.CeresBundleAdjustmentOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CeresPosePriorBundleAdjustmentOptions.check">(pycolmap.CeresPosePriorBundleAdjustmentOptions method)</a>
@@ -2919,6 +2925,10 @@
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.mergedict">(pycolmap.BundleAdjustmentOptions method)</a>
 </li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.mergedict">(pycolmap.BundleAdjustmentPosePriorOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPriors.mergedict">(pycolmap.BundleAdjustmentPriors method)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary.mergedict">(pycolmap.BundleAdjustmentSummary method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.mergedict">(pycolmap.Camera method)</a>
@@ -3117,7 +3127,11 @@
 </li>
       </ul></li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.TwoViewGeometryOptions.min_num_inliers">min_num_inliers (pycolmap.TwoViewGeometryOptions property)</a>
+
+      <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.ViewGraphCalibrationOptions.min_num_inliers">(pycolmap.ViewGraphCalibrationOptions property)</a>
 </li>
+      </ul></li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.DatabaseCacheOptions.min_num_matches">min_num_matches (pycolmap.DatabaseCacheOptions property)</a>
 
       <ul>
@@ -3533,10 +3547,10 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId.OPENCV_FISHEYE">OPENCV_FISHEYE (pycolmap.CameraModelId attribute)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_points">optimize_points (pycolmap.GlobalPositionerOptions property)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_positions">optimize_positions (pycolmap.GlobalPositionerOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_scales">optimize_scales (pycolmap.GlobalPositionerOptions property)</a>
@@ -3550,6 +3564,8 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.ostream">ostream (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SequentialPairingOptions.overlap">overlap (pycolmap.SequentialPairingOptions property)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.overwrite_position_covariance">overwrite_position_covariance (pycolmap.BundleAdjustmentPosePriorOptions property)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -3657,8 +3673,6 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PoissonMeshingOptions">PoissonMeshingOptions (class in pycolmap)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.FeatureKeypoints.pop">pop() (pycolmap.FeatureKeypoints method)</a>
 
       <ul>
@@ -3667,12 +3681,20 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.Point2DList.pop">(pycolmap.Point2DList method)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.pose_from_homography_matrix">pose_from_homography_matrix() (in module pycolmap)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.pose_prior">pose_prior (pycolmap.BundleAdjustmentOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PosePrior.pose_prior_id">pose_prior_id (pycolmap.PosePrior property)</a>
 </li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.DatabaseCache.pose_priors">pose_priors (pycolmap.DatabaseCache property)</a>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPriors.pose_priors">pose_priors (pycolmap.BundleAdjustmentPriors property)</a>
+
+      <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.DatabaseCache.pose_priors">(pycolmap.DatabaseCache property)</a>
 </li>
+      </ul></li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PoseGraph">PoseGraph (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PoseGraphEdge">PoseGraphEdge (class in pycolmap)</a>
@@ -3691,11 +3713,15 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PosePrior.position">position (pycolmap.PosePrior property)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.position_alignment_ransac">position_alignment_ransac (pycolmap.BundleAdjustmentPosePriorOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PosePrior.position_covariance">position_covariance (pycolmap.PosePrior property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.AbsolutePoseRefinementOptions.position_prior_covariance">position_prior_covariance (pycolmap.AbsolutePoseRefinementOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.AbsolutePoseRefinementOptions.position_prior_in_world">position_prior_in_world (pycolmap.AbsolutePoseRefinementOptions property)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.position_stddev">position_stddev (pycolmap.BundleAdjustmentPosePriorOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.VisualIndex.prepare">prepare() (pycolmap.VisualIndex method)</a>
 </li>
@@ -3731,11 +3757,17 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PosePriorBundleAdjustmentOptions.prior_position_fallback_stddev">prior_position_fallback_stddev (pycolmap.PosePriorBundleAdjustmentOptions property)</a>
 </li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type">prior_position_loss_function_type (pycolmap.CeresPosePriorBundleAdjustmentOptions property)</a>
-</li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale">prior_position_loss_scale (pycolmap.CeresPosePriorBundleAdjustmentOptions property)</a>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.CeresBundleAdjustmentOptions.prior_position_loss_function_type">prior_position_loss_function_type (pycolmap.CeresBundleAdjustmentOptions property)</a>
 
       <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type">(pycolmap.CeresPosePriorBundleAdjustmentOptions property)</a>
+</li>
+      </ul></li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.CeresBundleAdjustmentOptions.prior_position_loss_scale">prior_position_loss_scale (pycolmap.CeresBundleAdjustmentOptions property)</a>
+
+      <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale">(pycolmap.CeresPosePriorBundleAdjustmentOptions property)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.prior_position_loss_scale">(pycolmap.IncrementalPipelineOptions property)</a>
 </li>
       </ul></li>
@@ -4343,10 +4375,10 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.PoseGraph.subgraph">subgraph() (pycolmap.PoseGraph method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineStatus.SUCCESS">SUCCESS (pycolmap.IncrementalPipelineStatus attribute)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.AbsolutePoseEstimationOptions.summary">summary() (pycolmap.AbsolutePoseEstimationOptions method)</a>
 
       <ul>
@@ -4359,6 +4391,10 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.summary">(pycolmap.BundleAdjustmentConfig method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.summary">(pycolmap.BundleAdjustmentOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.summary">(pycolmap.BundleAdjustmentPosePriorOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPriors.summary">(pycolmap.BundleAdjustmentPriors method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary.summary">(pycolmap.BundleAdjustmentSummary method)</a>
 </li>
@@ -4589,6 +4625,10 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.todict">(pycolmap.BundleAdjustmentConfig method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.todict">(pycolmap.BundleAdjustmentOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.todict">(pycolmap.BundleAdjustmentPosePriorOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPriors.todict">(pycolmap.BundleAdjustmentPriors method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary.todict">(pycolmap.BundleAdjustmentSummary method)</a>
 </li>
@@ -4871,10 +4911,10 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Database.update_pose_prior">update_pose_prior() (pycolmap.Database method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Database.update_rig">update_rig() (pycolmap.Database method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Database.update_two_view_geometry">update_two_view_geometry() (pycolmap.Database method)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SiftExtractionOptions.upright">upright (pycolmap.SiftExtractionOptions property)</a>
@@ -4898,6 +4938,8 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.RotationEstimatorOptions.use_gravity">use_gravity (pycolmap.RotationEstimatorOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.use_parameter_block_ordering">use_parameter_block_ordering (pycolmap.GlobalPositionerOptions property)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentPosePriorOptions.use_position">use_position (pycolmap.BundleAdjustmentPosePriorOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.AbsolutePoseRefinementOptions.use_position_prior">use_position_prior (pycolmap.AbsolutePoseRefinementOptions property)</a>
 </li>
@@ -5049,6 +5091,8 @@
 <h2 id="W">W</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.ViewGraphCalibrationOptions.warmup_loss_function_scale">warmup_loss_function_scale (pycolmap.ViewGraphCalibrationOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.logging.WARNING">WARNING (pycolmap.logging attribute)</a>
 
       <ul>
@@ -5217,7 +5261,7 @@
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 8636cd0 (2026-12-01)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | a7751f6 (2026-12-08)</p></div>
       
     </div>
   
