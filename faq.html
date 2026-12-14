@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=25ef32f8"></script>
+    <script src="_static/documentation_options.js?v=12c3e01e"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | a7751f6 (2026-12-08)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 7b2282f (2026-12-14)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -819,8 +819,8 @@ becomes too slow but is usually less robust than the other two pipelines.</p></l
 <h2>Reconstruction with pose priors (GPS)<a class="headerlink" href="#reconstruction-with-pose-priors-gps" title="Link to this heading">#</a></h2>
 <p>If your images have GPS information in their EXIF metadata, COLMAP
 automatically extracts and stores it as pose priors in the database during
-feature extraction. These priors can then be used during reconstruction with
-the <code class="docutils literal notranslate"><span class="pre">pose_prior_mapper</span></code>:</p>
+feature extraction. These priors can then be used during incremental
+reconstruction by enabling <code class="docutils literal notranslate"><span class="pre">--Mapper.use_prior_position</span> <span class="pre">1</span></code> in <code class="docutils literal notranslate"><span class="pre">mapper</span></code>:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>colmap feature_extractor \
     --database_path $PROJECT_PATH/database.db \
     --image_path $PROJECT_PATH/images
@@ -828,19 +828,39 @@ the <code class="docutils literal notranslate"><span class="pre">pose_prior_mapp
 colmap exhaustive_matcher \
     --database_path $PROJECT_PATH/database.db
 
-colmap pose_prior_mapper \
+colmap mapper \
     --database_path $PROJECT_PATH/database.db \
     --image_path $PROJECT_PATH/images \
-    --output_path $PROJECT_PATH/sparse
+    --output_path $PROJECT_PATH/sparse \
+    --Mapper.use_prior_position 1
 </pre></div>
 </div>
-<p>The <code class="docutils literal notranslate"><span class="pre">pose_prior_mapper</span></code> is essentially the incremental mapper with prior
-position constraints enabled. You can override the priors covariance (uncertainty)
-using <code class="docutils literal notranslate"><span class="pre">--overwrite_priors_covariance</span></code>.  The new covariance will be built based
-on the values of <code class="docutils literal notranslate"><span class="pre">--prior_position_std_x</span></code>, <code class="docutils literal notranslate"><span class="pre">--prior_position_std_y</span></code>, and
-<code class="docutils literal notranslate"><span class="pre">--prior_position_std_z</span></code> (default: 1.0 meter each).</p>
-<p>For geo-registration of an already reconstructed model (without using priors
-during mapping), see the <a class="reference internal" href="#geo-registration">Geo-registration</a> section.</p>
+<p>You can override the prior covariances (uncertainties) in memory, without
+modifying the database, using
+<code class="docutils literal notranslate"><span class="pre">--Mapper.overwrite_prior_position_covariance</span> <span class="pre">1</span></code> together with
+<code class="docutils literal notranslate"><span class="pre">--Mapper.prior_position_stddev_x</span></code>, <code class="docutils literal notranslate"><span class="pre">--Mapper.prior_position_stddev_y</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">--Mapper.prior_position_stddev_z</span></code> (also used as the fallback standard
+deviation when a prior covariance is unset; default: 1.0 meter each). The
+standalone <code class="docutils literal notranslate"><span class="pre">pose_prior_mapper</span></code> command is retained as a deprecated alias for
+<code class="docutils literal notranslate"><span class="pre">mapper</span> <span class="pre">--Mapper.use_prior_position</span> <span class="pre">1</span></code>.</p>
+<p>You can also run standalone bundle adjustment with position priors on an
+existing reconstruction by passing <code class="docutils literal notranslate"><span class="pre">--database_path</span></code> and
+<code class="docutils literal notranslate"><span class="pre">--BundleAdjustment.use_prior_position</span> <span class="pre">1</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>colmap bundle_adjuster \
+    --input_path $PROJECT_PATH/sparse/0 \
+    --output_path $PROJECT_PATH/sparse/0 \
+    --database_path $PROJECT_PATH/database.db \
+    --BundleAdjustment.use_prior_position 1
+</pre></div>
+</div>
+<p>Note that priors are matched to images by <code class="docutils literal notranslate"><span class="pre">image_id</span></code> (so <code class="docutils literal notranslate"><span class="pre">--database_path</span></code>
+must be the database the reconstruction was built from); when at least 3 valid
+priors are present (with at least one variable camera pose),
+<code class="docutils literal notranslate"><span class="pre">bundle_adjuster</span></code> aligns the output model into the prior coordinate frame
+(Cartesian, or local ENU anchored at the first WGS84 prior); otherwise, it logs
+a warning and runs standard bundle adjustment without priors. If you need a
+specific target coordinate frame (e.g., ECEF or a custom ENU origin), run
+<code class="docutils literal notranslate"><span class="pre">model_aligner</span></code> afterwards; see the <a class="reference internal" href="#geo-registration">Geo-registration</a> section.</p>
 </section>
 <section id="share-intrinsics">
 <span id="faq-share-intrinsics"></span><h2>Share intrinsics<a class="headerlink" href="#share-intrinsics" title="Link to this heading">#</a></h2>
@@ -1614,7 +1634,7 @@ probably insufficient GPU memory, as discussed in a separate item in this list.<
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | a7751f6 (2026-12-08)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 7b2282f (2026-12-14)</p></div>
       
     </div>
   

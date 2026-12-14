@@ -47,7 +47,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="../_static/documentation_options.js?v=25ef32f8"></script>
+    <script src="../_static/documentation_options.js?v=12c3e01e"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -64,7 +64,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | a7751f6 (2026-12-08)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 7b2282f (2026-12-14)" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -5741,12 +5741,6 @@ are part of a 3D point track. (int, default: 0)</p>
 <dd><p>Whether to load all candidate images regardless of whether they have correspondences. Only useful for triangulation. (bool, default: False)</p>
 </dd></dl>
 
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.DatabaseCacheOptions.convert_pose_priors_to_enu">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">convert_pose_priors_to_enu</span></span><a class="headerlink" href="#pycolmap.DatabaseCacheOptions.convert_pose_priors_to_enu" title="Link to this definition">#</a></dt>
-<dd><p>Whether to convert pose priors to ENU coordinate system. (bool, default: False)</p>
-</dd></dl>
-
 <dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.DatabaseCacheOptions.summary">
 <span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.DatabaseCacheOptions" title="pycolmap.DatabaseCacheOptions"><span class="pre">pycolmap.DatabaseCacheOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.DatabaseCacheOptions.summary" title="Link to this definition">#</a></dt>
@@ -6148,6 +6142,12 @@ are part of a 3D point track. (int, default: 0)</p>
 <dt class="sig sig-object py" id="pycolmap.Reconstruction.is_valid">
 <span class="sig-name descname"><span class="pre">is_valid</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Reconstruction" title="pycolmap.Reconstruction"><span class="pre">pycolmap.Reconstruction</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.Reconstruction.is_valid" title="Link to this definition">#</a></dt>
 <dd><p>Check whether the reconstruction object is internally consistent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.Reconstruction.has_metric_scale">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">has_metric_scale</span></span><a class="headerlink" href="#pycolmap.Reconstruction.has_metric_scale" title="Link to this definition">#</a></dt>
+<dd><p>Whether the reconstruction is known to be in metric scale (in-memory only, not persisted).</p>
 </dd></dl>
 
 <dl class="py method">
@@ -8978,119 +8978,6 @@ are part of a 3D point track. (int, default: 0)</p>
 </dd></dl>
 
 <dl class="py class">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">CeresPosePriorBundleAdjustmentOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions" title="Link to this definition">#</a></dt>
-<dd><p>Overloaded function.</p>
-<ol class="arabic simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-</ol>
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">prior_position_loss_function_type</span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type" title="Link to this definition">#</a></dt>
-<dd><p>Loss function for prior position loss. (LossFunctionType, default: LossFunctionType.TRIVIAL)</p>
-</dd></dl>
-
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">prior_position_loss_scale</span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale" title="Link to this definition">#</a></dt>
-<dd><p>Threshold on the residual for the robust loss (sqrt of chi2 for 3DOF at 95% = 2.795). (float, default: 2.7954834829151074)</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.check">
-<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions" title="pycolmap.CeresPosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.check" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.summary">
-<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span>
-
-<dl>
-<dd><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions" title="pycolmap.CeresPosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>,</dd>
-</dl>
-
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.summary" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.mergedict">
-<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.mergedict" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.CeresPosePriorBundleAdjustmentOptions.todict">
-<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span>
-
-<dl>
-<dd><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions" title="pycolmap.CeresPosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.CeresPosePriorBundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>,</dd>
-</dl>
-
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.todict" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="py class">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">PosePriorBundleAdjustmentOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="Link to this definition">#</a></dt>
-<dd><p>Overloaded function.</p>
-<ol class="arabic simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.PosePriorBundleAdjustmentOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.PosePriorBundleAdjustmentOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.PosePriorBundleAdjustmentOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
-</ol>
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.prior_position_fallback_stddev">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">prior_position_fallback_stddev</span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.prior_position_fallback_stddev" title="Link to this definition">#</a></dt>
-<dd><p>Fallback if no prior position covariance is provided. (float, default: 1.0)</p>
-</dd></dl>
-
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.alignment_ransac">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">alignment_ransac</span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.alignment_ransac" title="Link to this definition">#</a></dt>
-<dd><p>RANSAC options for Sim3 alignment. (RANSACOptions, default: RANSACOptions(max_error=0.0, min_inlier_ratio=0.1, confidence=0.99, dyn_num_trials_multiplier=3.0, min_num_trials=0, max_num_trials=2147483647, random_seed=-1, num_threads=1))</p>
-</dd></dl>
-
-<dl class="py property">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.ceres">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ceres</span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.ceres" title="Link to this definition">#</a></dt>
-<dd><p>Ceres-specific pose prior bundle adjustment options. (CeresPosePriorBundleAdjustmentOptions, default: CeresPosePriorBundleAdjustmentOptions(prior_position_loss_function_type=LossFunctionType.TRIVIAL, prior_position_loss_scale=2.7954834829151074))</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.check">
-<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="pycolmap.PosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.PosePriorBundleAdjustmentOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.check" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.summary">
-<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span>
-
-<dl>
-<dd><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="pycolmap.PosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.PosePriorBundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>,</dd>
-</dl>
-
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.summary" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.mergedict">
-<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.mergedict" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pycolmap.PosePriorBundleAdjustmentOptions.todict">
-<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="pycolmap.PosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.PosePriorBundleAdjustmentOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.PosePriorBundleAdjustmentOptions.todict" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="py class">
 <dt class="sig sig-object py" id="pycolmap.BundleAdjuster">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">BundleAdjuster</span></span><span class="sig-paren">(</span>
 
@@ -9171,38 +9058,6 @@ are part of a 3D point track. (int, default: 0)</p>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.CeresBundleAdjuster" title="pycolmap.CeresBundleAdjuster"><span class="pre">pycolmap.CeresBundleAdjuster</span></a></span></span><a class="headerlink" href="#pycolmap.create_default_ceres_bundle_adjuster" title="Link to this definition">#</a></dt>
 <dd><p>Create a Ceres bundle adjuster. If options.pose_prior.use_position is enabled and the position priors are usable, the reconstruction is aligned to them at construction.</p>
-</dd></dl>
-
-<dl class="py function">
-<dt class="sig sig-object py" id="pycolmap.create_pose_prior_bundle_adjuster">
-<span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">create_pose_prior_bundle_adjuster</span></span><span class="sig-paren">(</span>
-
-<dl>
-<dd><em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BundleAdjustmentOptions" title="pycolmap.BundleAdjustmentOptions"><span class="pre">pycolmap.BundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">prior_options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="pycolmap.PosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.PosePriorBundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">config</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BundleAdjustmentConfig" title="pycolmap.BundleAdjustmentConfig"><span class="pre">pycolmap.BundleAdjustmentConfig</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">pose_priors</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#pycolmap.PosePrior" title="pycolmap.PosePrior"><span class="pre">pycolmap.PosePrior</span></a><span class="p"><span class="pre">]</span></span></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">reconstruction</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Reconstruction" title="pycolmap.Reconstruction"><span class="pre">pycolmap.Reconstruction</span></a></span></em>,</dd>
-</dl>
-
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.BundleAdjuster" title="pycolmap.BundleAdjuster"><span class="pre">pycolmap.BundleAdjuster</span></a></span></span><a class="headerlink" href="#pycolmap.create_pose_prior_bundle_adjuster" title="Link to this definition">#</a></dt>
-<dd><p>Deprecated: use create_default_bundle_adjuster with options.pose_prior.use_position and BundleAdjustmentPriors instead.</p>
-</dd></dl>
-
-<dl class="py function">
-<dt class="sig sig-object py" id="pycolmap.create_pose_prior_ceres_bundle_adjuster">
-<span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">create_pose_prior_ceres_bundle_adjuster</span></span><span class="sig-paren">(</span>
-
-<dl>
-<dd><em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BundleAdjustmentOptions" title="pycolmap.BundleAdjustmentOptions"><span class="pre">pycolmap.BundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">prior_options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.PosePriorBundleAdjustmentOptions" title="pycolmap.PosePriorBundleAdjustmentOptions"><span class="pre">pycolmap.PosePriorBundleAdjustmentOptions</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">config</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BundleAdjustmentConfig" title="pycolmap.BundleAdjustmentConfig"><span class="pre">pycolmap.BundleAdjustmentConfig</span></a></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">pose_priors</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#pycolmap.PosePrior" title="pycolmap.PosePrior"><span class="pre">pycolmap.PosePrior</span></a><span class="p"><span class="pre">]</span></span></span></em>,</dd>
-<dd><em class="sig-param"><span class="n"><span class="pre">reconstruction</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Reconstruction" title="pycolmap.Reconstruction"><span class="pre">pycolmap.Reconstruction</span></a></span></em>,</dd>
-</dl>
-
-<span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pycolmap.CeresBundleAdjuster" title="pycolmap.CeresBundleAdjuster"><span class="pre">pycolmap.CeresBundleAdjuster</span></a></span></span><a class="headerlink" href="#pycolmap.create_pose_prior_ceres_bundle_adjuster" title="Link to this definition">#</a></dt>
-<dd><p>Deprecated: use create_default_ceres_bundle_adjuster with options.pose_prior.use_position and BundleAdjustmentPriors instead.</p>
 </dd></dl>
 
 <dl class="py class">
@@ -9479,7 +9334,8 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_generalized_absolute_pose" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Repeated observations of a landmark must have exactly equal 3D coordinates. num_inliers counts unique 3D points; inlier_mask is per correspondence.</p>
+</dd></dl>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="pycolmap.refine_generalized_absolute_pose">
@@ -9517,7 +9373,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_and_refine_generalized_absolute_pose" title="Link to this definition">#</a></dt>
-<dd><p>Robustly estimate generalized absolute pose using LO-RANSAC followed by non-linear refinement. Returns the refined rig_from_world, inliers, and cameras (and optionally the 6x6 covariance), or None on failure.</p>
+<dd><p>Robustly estimate generalized absolute pose using LO-RANSAC followed by non-linear refinement. Returns the refined rig_from_world, inliers, and cameras (and optionally the 6x6 covariance), or None on failure. Repeated observations of a landmark must have exactly equal 3D coordinates. num_inliers counts unique 3D points; inlier_mask is per correspondence.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -9534,7 +9390,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_scaled_generalized_absolute_pose" title="Link to this definition">#</a></dt>
-<dd><p>Robustly estimate generalized absolute pose and the scale of the rig geometry using LO-RANSAC.</p>
+<dd><p>Robustly estimate generalized absolute pose and the scale of the rig geometry using LO-RANSAC. Repeated observations of a landmark must have exactly equal 3D coordinates. num_inliers counts unique 3D points; inlier_mask is per correspondence.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -9573,7 +9429,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </dl>
 
 <span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.estimate_and_refine_scaled_generalized_absolute_pose" title="Link to this definition">#</a></dt>
-<dd><p>Robustly estimate generalized absolute pose and scale using LO-RANSAC followed by non-linear refinement. Returns the refined rig_from_world, inliers, and cameras (and optionally the 7x7 covariance), or None on failure.</p>
+<dd><p>Robustly estimate generalized absolute pose and scale using LO-RANSAC followed by non-linear refinement. Returns the refined rig_from_world, inliers, and cameras (and optionally the 7x7 covariance), or None on failure. Repeated observations of a landmark must have exactly equal 3D coordinates. num_inliers counts unique 3D points; inlier_mask is per correspondence.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -12549,6 +12405,18 @@ are part of a 3D point track. (int, default: 0)</p>
 </dd></dl>
 
 <dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.IncrementalPipelineOptions.prior_position_stddev">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">prior_position_stddev</span></span><a class="headerlink" href="#pycolmap.IncrementalPipelineOptions.prior_position_stddev" title="Link to this definition">#</a></dt>
+<dd><p>Per-axis fallback position standard deviation [m] used when a PosePrior lacks a finite covariance, or unconditionally when overwrite_prior_position_covariance is True. (ndarray, default: array([1., 1., 1.]))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.IncrementalPipelineOptions.overwrite_prior_position_covariance">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">overwrite_prior_position_covariance</span></span><a class="headerlink" href="#pycolmap.IncrementalPipelineOptions.overwrite_prior_position_covariance" title="Link to this definition">#</a></dt>
+<dd><p>Whether to ignore per-prior covariances and overwrite them in memory with diag(prior_position_stddev^2). (bool, default: False)</p>
+</dd></dl>
+
+<dl class="py property">
 <dt class="sig sig-object py" id="pycolmap.IncrementalPipelineOptions.use_robust_loss_on_prior_position">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">use_robust_loss_on_prior_position</span></span><a class="headerlink" href="#pycolmap.IncrementalPipelineOptions.use_robust_loss_on_prior_position" title="Link to this definition">#</a></dt>
 <dd><p>Whether to use a robust loss on prior camera positions. (bool, default: False)</p>
@@ -13019,7 +12887,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="pycolmap.HierarchicalPipelineOptions.incremental_options">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">incremental_options</span></span><a class="headerlink" href="#pycolmap.HierarchicalPipelineOptions.incremental_options" title="Link to this definition">#</a></dt>
-<dd><p>Options used to reconstruct each cluster individually. (IncrementalPipelineOptions, default: IncrementalPipelineOptions(min_num_matches=15, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=10, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=True, num_threads=-1, random_seed=-1, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index=’-1’, ba_min_num_images_gpu_solver=50, ba_max_num_images_direct_dense_cpu_solver=50, ba_max_num_images_direct_sparse_cpu_solver=1000, ba_max_num_images_direct_dense_gpu_solver=200, ba_max_num_images_direct_sparse_gpu_solver=4000, ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=2.7954834829151074, snapshot_path=PosixPath(‘.’), snapshot_frames_freq=0, image_path=PosixPath(‘.’), image_names=[], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=100, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=16.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=30, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=1.5, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1)))</p>
+<dd><p>Options used to reconstruct each cluster individually. (IncrementalPipelineOptions, default: IncrementalPipelineOptions(min_num_matches=15, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=10, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=True, num_threads=-1, random_seed=-1, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index=’-1’, ba_min_num_images_gpu_solver=50, ba_max_num_images_direct_dense_cpu_solver=50, ba_max_num_images_direct_sparse_cpu_solver=1000, ba_max_num_images_direct_dense_gpu_solver=200, ba_max_num_images_direct_sparse_gpu_solver=4000, ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, prior_position_stddev=array([1., 1., 1.]), overwrite_prior_position_covariance=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=2.7954834829151074, snapshot_path=PosixPath(‘.’), snapshot_frames_freq=0, image_path=PosixPath(‘.’), image_names=[], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=100, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=16.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=30, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=1.5, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1)))</p>
 </dd></dl>
 
 <dl class="py method">
@@ -14730,6 +14598,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <dl>
 <dd><em class="sig-param"><span class="n"><span class="pre">reconstruction</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.Reconstruction" title="pycolmap.Reconstruction"><span class="pre">pycolmap.Reconstruction</span></a></span></em>,</dd>
 <dd><em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BundleAdjustmentOptions" title="pycolmap.BundleAdjustmentOptions"><span class="pre">pycolmap.BundleAdjustmentOptions</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">BundleAdjustmentOptions()</span></span></em>,</dd>
+<dd><em class="sig-param"><span class="n"><span class="pre">database_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">os.PathLike</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">bytes</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>,</dd>
 <dd><em class="sig-param"><span class="n"><span class="pre">cancellation_token</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.CancellationToken" title="pycolmap.CancellationToken"><span class="pre">pycolmap.CancellationToken</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>,</dd>
 </dl>
 
@@ -16181,7 +16050,6 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.ignore_watermarks"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.ignore_watermarks</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.image_names"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.image_names</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.load_all_images"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.load_all_images</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.convert_pose_priors_to_enu"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.convert_pose_priors_to_enu</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.summary"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.summary()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.mergedict()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.DatabaseCacheOptions.todict"><code class="docutils literal notranslate"><span class="pre">DatabaseCacheOptions.todict()</span></code></a></li>
@@ -16251,6 +16119,7 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.exists_image"><code class="docutils literal notranslate"><span class="pre">Reconstruction.exists_image()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.exists_point3D"><code class="docutils literal notranslate"><span class="pre">Reconstruction.exists_point3D()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.is_valid"><code class="docutils literal notranslate"><span class="pre">Reconstruction.is_valid()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.has_metric_scale"><code class="docutils literal notranslate"><span class="pre">Reconstruction.has_metric_scale</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.load"><code class="docutils literal notranslate"><span class="pre">Reconstruction.load()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.tear_down"><code class="docutils literal notranslate"><span class="pre">Reconstruction.tear_down()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.Reconstruction.add_rig"><code class="docutils literal notranslate"><span class="pre">Reconstruction.add_rig()</span></code></a></li>
@@ -16699,25 +16568,6 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BundleAdjustmentPriors.todict"><code class="docutils literal notranslate"><span class="pre">BundleAdjustmentPriors.todict()</span></code></a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.prior_position_loss_function_type</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.prior_position_loss_scale</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.check"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.check()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.summary"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.summary()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.mergedict()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.CeresPosePriorBundleAdjustmentOptions.todict"><code class="docutils literal notranslate"><span class="pre">CeresPosePriorBundleAdjustmentOptions.todict()</span></code></a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.prior_position_fallback_stddev"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.prior_position_fallback_stddev</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.alignment_ransac"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.alignment_ransac</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.ceres"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.ceres</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.check"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.check()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.summary"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.summary()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.mergedict()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.PosePriorBundleAdjustmentOptions.todict"><code class="docutils literal notranslate"><span class="pre">PosePriorBundleAdjustmentOptions.todict()</span></code></a></li>
-</ul>
-</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BundleAdjuster"><code class="docutils literal notranslate"><span class="pre">BundleAdjuster</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BundleAdjuster.solve"><code class="docutils literal notranslate"><span class="pre">BundleAdjuster.solve()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BundleAdjuster.options"><code class="docutils literal notranslate"><span class="pre">BundleAdjuster.options</span></code></a></li>
@@ -16731,8 +16581,6 @@ are part of a 3D point track. (int, default: 0)</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.create_default_bundle_adjuster"><code class="docutils literal notranslate"><span class="pre">create_default_bundle_adjuster()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.create_default_ceres_bundle_adjuster"><code class="docutils literal notranslate"><span class="pre">create_default_ceres_bundle_adjuster()</span></code></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.create_pose_prior_bundle_adjuster"><code class="docutils literal notranslate"><span class="pre">create_pose_prior_bundle_adjuster()</span></code></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.create_pose_prior_ceres_bundle_adjuster"><code class="docutils literal notranslate"><span class="pre">create_pose_prior_ceres_bundle_adjuster()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BACovarianceOptionsParams"><code class="docutils literal notranslate"><span class="pre">BACovarianceOptionsParams</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BACovarianceOptionsParams.name"><code class="docutils literal notranslate"><span class="pre">BACovarianceOptionsParams.name</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BACovarianceOptionsParams.value"><code class="docutils literal notranslate"><span class="pre">BACovarianceOptionsParams.value</span></code></a></li>
@@ -17219,6 +17067,8 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.ba_local_backend"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.ba_local_backend</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.ba_global_backend"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.ba_global_backend</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.use_prior_position"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.use_prior_position</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.prior_position_stddev"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.prior_position_stddev</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.overwrite_prior_position_covariance"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.overwrite_prior_position_covariance</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.use_robust_loss_on_prior_position"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.use_robust_loss_on_prior_position</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.prior_position_loss_scale"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.prior_position_loss_scale</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.IncrementalPipelineOptions.snapshot_path"><code class="docutils literal notranslate"><span class="pre">IncrementalPipelineOptions.snapshot_path</span></code></a></li>
@@ -17715,7 +17565,7 @@ are part of a 3D point track. (int, default: 0)</p>
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | a7751f6 (2026-12-08)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 7b2282f (2026-12-14)</p></div>
       
     </div>
   
