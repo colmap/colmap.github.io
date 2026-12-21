@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=f9bb74b9"></script>
+    <script src="_static/documentation_options.js?v=1bc47aa8"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | f482e6c (2026-12-21)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | d8ab707 (2026-12-21)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -721,7 +721,7 @@ frame have identical filenames across all folders):</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>colmap feature_extractor \
     --image_path $DATASET_PATH/images \
     --database_path $DATASET_PATH/database.db \
-    --ImageReader.single_camera_per_folder 1
+    --ImageReader.camera_mode PER_FOLDER
 </pre></div>
 </div>
 <p>By default, the resulting database now contains a separate rig for each camera
@@ -792,7 +792,7 @@ the option of keeping the relative poses in the rig fixed using
 know that a specific set of sensors are rigidly mounted and exposed at the same
 time, one can attempt the following two-step reconstruction approach. Before
 starting, ensure to organize your images as detailed above and perform feature
-extraction with the <code class="docutils literal notranslate"><span class="pre">--ImageReader.single_camera_per_folder</span> <span class="pre">1</span></code> option.</p>
+extraction with the <code class="docutils literal notranslate"><span class="pre">--ImageReader.camera_mode</span> <span class="pre">PER_FOLDER</span></code> option.</p>
 <p>Next, reconstruct the scene without rig constraints by modeling each camera as
 its own rig (the default behavior of COLMAP without further configuration). Note
 that this can be a partial reconstruction from a subset of the full set of input
@@ -838,7 +838,7 @@ the ETH3D rig datasets using COLMAP’s rig support:</p>
 <span class="n">colmap</span> <span class="n">feature_extractor</span> \
     <span class="o">--</span><span class="n">database_path</span> <span class="n">terrains</span><span class="o">/</span><span class="n">database</span><span class="o">.</span><span class="n">db</span> \
     <span class="o">--</span><span class="n">image_path</span> <span class="n">terrains</span><span class="o">/</span><span class="n">images</span> \
-    <span class="o">--</span><span class="n">ImageReader</span><span class="o">.</span><span class="n">single_camera_per_folder</span> <span class="mi">1</span>
+    <span class="o">--</span><span class="n">ImageReader</span><span class="o">.</span><span class="n">camera_mode</span> <span class="n">PER_FOLDER</span>
 </pre></div>
 </div>
 <p>The ETH3D dataset conveniently comes with a groundtruth COLMAP reconstruction
@@ -1016,7 +1016,7 @@ can be installed with <code class="docutils literal notranslate"><span class="pr
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | f482e6c (2026-12-21)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | d8ab707 (2026-12-21)</p></div>
       
     </div>
   
