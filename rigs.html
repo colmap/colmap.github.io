@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -821,7 +821,7 @@ reconstruction with configured rigs and frames:</p>
 </div>
 <p>or alternatively start the reconstruction process from scratch with rig
 constraints, which may lead to more accurate reconstruction results:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>colmap mapper
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>colmap mapper \
     --image_path $DATASET_PATH/images \
     --database_path $DATASET_PATH/database.db \
     --output_path $DATASET_PATH/sparse-model-with-rigs-and-frames
@@ -880,9 +880,9 @@ automatically infer the average rig extrinsics and camera parameters.</p>
 </pre></div>
 </div>
 <p>Depending on the accuracy of the provided sensor_from_rig poses, you can optionally
-enable the option <cite>–FeatureMatching.rig_verification 1</cite> or, if you know that the
+enable the option <code class="docutils literal notranslate"><span class="pre">--FeatureMatching.rig_verification</span> <span class="pre">1</span></code> or, if you know that the
 sensors within the same frame do not have visual overlap, you can enable the option
-<cite>–FeatureMatching.skip_image_pairs_in_same_frame 1</cite>.</p>
+<code class="docutils literal notranslate"><span class="pre">--FeatureMatching.skip_image_pairs_in_same_frame</span> <span class="pre">1</span></code>.</p>
 <p>Finally, we reconstruct the scene using the mapper while keeping the groundtruth
 sensor rig poses and camera parameters fixed:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">mkdir</span> <span class="o">-</span><span class="n">p</span> <span class="n">terrains</span><span class="o">/</span><span class="n">sparse</span>
@@ -1016,7 +1016,7 @@ can be installed with <code class="docutils literal notranslate"><span class="pr
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   

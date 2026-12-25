@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -691,9 +691,12 @@ Python with pycolmap.</p>
 <p>The database contains the following tables:</p>
 <ul class="simple">
 <li><p>rigs</p></li>
+<li><p>rig_sensors</p></li>
 <li><p>cameras</p></li>
 <li><p>frames</p></li>
+<li><p>frame_data</p></li>
 <li><p>images</p></li>
+<li><p>pose_priors</p></li>
 <li><p>keypoints</p></li>
 <li><p>descriptors</p></li>
 <li><p>matches</p></li>
@@ -704,13 +707,16 @@ either create a new project in the GUI or run the <code class="docutils literal 
 <section id="rigs-and-sensors">
 <h2>Rigs and Sensors<a class="headerlink" href="#rigs-and-sensors" title="Link to this heading">#</a></h2>
 <p>The relation between rigs and sensors (cameras, etc.) is 1-to-N with one sensor
-being chosen as the reference sensor to define the origin of the rig. Each sensor
-must only be part of one rig.</p>
+being chosen as the reference sensor (stored in <code class="docutils literal notranslate"><span class="pre">rigs</span></code>) to define the origin
+of the rig. Non-reference sensors and their optional <code class="docutils literal notranslate"><span class="pre">sensor_from_rig</span></code> poses
+are stored in <code class="docutils literal notranslate"><span class="pre">rig_sensors</span></code>. Each sensor must only be part of one rig.</p>
 </section>
 <section id="rigs-and-frames">
 <h2>Rigs and Frames<a class="headerlink" href="#rigs-and-frames" title="Link to this heading">#</a></h2>
-<p>The relation between rigs and frames is 1-to-N, where a frame defines a specific
-instance of the rig with all or a subset of sensors exposed at the same time.</p>
+<p>The relation between rigs and frames is 1-to-N, where a frame (in <code class="docutils literal notranslate"><span class="pre">frames</span></code>)
+defines a specific instance of the rig with all or a subset of sensors exposed
+at the same time. The individual sensor measurements belonging to each frame
+are linked in <code class="docutils literal notranslate"><span class="pre">frame_data</span></code>.</p>
 </section>
 <section id="cameras-and-images">
 <h2>Cameras and Images<a class="headerlink" href="#cameras-and-images" title="Link to this heading">#</a></h2>
@@ -718,7 +724,10 @@ instance of the rig with all or a subset of sensors exposed at the same time.</p
 implications for Structure-from-Motion, since one camera shares the same
 intrinsic parameters (focal length, principal point, distortion, etc.), while
 every image has separate extrinsic parameters (orientation and location).</p>
-<p>The intrinsic parameters of cameras are stored as contiguous binary blobs in
+<p>The <code class="docutils literal notranslate"><span class="pre">cameras</span></code> table uses a composite primary key <code class="docutils literal notranslate"><span class="pre">(camera_id,</span> <span class="pre">source)</span></code>,
+allowing multiple calibration sources (e.g., <code class="docutils literal notranslate"><span class="pre">GUESS</span></code>, <code class="docutils literal notranslate"><span class="pre">EXIF</span></code>, <code class="docutils literal notranslate"><span class="pre">USER</span></code>,
+or learned single-view calibration) to be stored for the same <code class="docutils literal notranslate"><span class="pre">camera_id</span></code>.
+The intrinsic parameters of cameras are stored as contiguous binary blobs in
 <code class="docutils literal notranslate"><span class="pre">float64</span></code>, ordered as specified in <code class="docutils literal notranslate"><span class="pre">src/colmap/sensor/models.h</span></code>. COLMAP only
 uses cameras that are referenced by images, all other cameras are ignored.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">name</span></code> column in the images table is the unique relative path in the image
@@ -727,6 +736,13 @@ locations, as long as the relative folder structure is preserved.</p>
 <p>When manually inserting images and cameras into the database, make sure
 that all identifiers are positive and non-zero, i.e. <code class="docutils literal notranslate"><span class="pre">image_id</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>
 and <code class="docutils literal notranslate"><span class="pre">camera_id</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>.</p>
+</section>
+<section id="pose-priors">
+<h2>Pose Priors<a class="headerlink" href="#pose-priors" title="Link to this heading">#</a></h2>
+<p>Prior sensor pose information (such as GPS positions, position covariances,
+and EXIF-derived gravity directions) is stored in the <code class="docutils literal notranslate"><span class="pre">pose_priors</span></code> table,
+associated with a sensor measurement via <code class="docutils literal notranslate"><span class="pre">(corr_data_id,</span> <span class="pre">corr_sensor_id,</span>
+<span class="pre">corr_sensor_type)</span></code> and a <code class="docutils literal notranslate"><span class="pre">coordinate_system</span></code> enum (WGS84 or Cartesian).</p>
 </section>
 <section id="keypoints-and-descriptors">
 <h2>Keypoints and Descriptors<a class="headerlink" href="#keypoints-and-descriptors" title="Link to this heading">#</a></h2>
@@ -750,9 +766,11 @@ feature).</p></li>
 <li><p><strong>LOMA_B128</strong>: <code class="docutils literal notranslate"><span class="pre">float32</span></code> descriptors with 128 dimensions (512 bytes per
 feature).</p></li>
 </ul>
-<p>The <code class="docutils literal notranslate"><span class="pre">cols</span></code> column in the descriptors table specifies the number of bytes per
-descriptor row. For <code class="docutils literal notranslate"><span class="pre">uint8</span></code> descriptors, this equals the descriptor dimension.
-For <code class="docutils literal notranslate"><span class="pre">float32</span></code> descriptors, this equals <code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">*</span> <span class="pre">dimension</span></code>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">type</span></code> column in the descriptors table records the feature extractor type
+(see <code class="docutils literal notranslate"><span class="pre">FeatureExtractorType</span></code> in <code class="docutils literal notranslate"><span class="pre">src/colmap/feature/types.h</span></code>), and the
+<code class="docutils literal notranslate"><span class="pre">cols</span></code> column specifies the number of bytes per descriptor row. For <code class="docutils literal notranslate"><span class="pre">uint8</span></code>
+descriptors, this equals the descriptor dimension. For <code class="docutils literal notranslate"><span class="pre">float32</span></code> descriptors,
+this equals <code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">*</span> <span class="pre">dimension</span></code>.</p>
 <p>In both tables, the <code class="docutils literal notranslate"><span class="pre">rows</span></code> table specifies the number of detected features per
 image, while <code class="docutils literal notranslate"><span class="pre">rows=0</span></code> means that an image has no features. For feature matching
 and geometric verification, every image must have a corresponding keypoints and
@@ -779,7 +797,7 @@ follows:</p>
 <p>and image identifiers can be uniquely determined from the <code class="docutils literal notranslate"><span class="pre">pair_id</span></code> as:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">pair_id_to_image_ids</span><span class="p">(</span><span class="n">pair_id</span><span class="p">):</span>
     <span class="n">image_id2</span> <span class="o">=</span> <span class="n">pair_id</span> <span class="o">%</span> <span class="mi">2147483647</span>
-    <span class="n">image_id1</span> <span class="o">=</span> <span class="p">(</span><span class="n">pair_id</span> <span class="o">-</span> <span class="n">image_id2</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2147483647</span>
+    <span class="n">image_id1</span> <span class="o">=</span> <span class="p">(</span><span class="n">pair_id</span> <span class="o">-</span> <span class="n">image_id2</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2147483647</span>
     <span class="k">return</span> <span class="n">image_id1</span><span class="p">,</span> <span class="n">image_id2</span>
 </pre></div>
 </div>
@@ -847,6 +865,7 @@ in the <code class="docutils literal notranslate"><span class="pre">src/colmap/e
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rigs-and-sensors">Rigs and Sensors</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rigs-and-frames">Rigs and Frames</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cameras-and-images">Cameras and Images</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pose-priors">Pose Priors</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keypoints-and-descriptors">Keypoints and Descriptors</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matches-and-two-view-geometries">Matches and two-view geometries</a></li>
 </ul>
@@ -898,7 +917,7 @@ in the <code class="docutils literal notranslate"><span class="pre">src/colmap/e
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   

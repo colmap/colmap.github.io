@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -896,14 +896,15 @@ manually select to use CPU-based feature extraction and matching by setting the
 
     Available commands:
       help
+      version
       gui
       automatic_reconstructor
       bundle_adjuster
-      single_view_calibrator
       color_extractor
       database_cleaner
       database_creator
       database_merger
+      advancing_front_mesher
       delaunay_mesher
       exhaustive_matcher
       feature_extractor
@@ -941,6 +942,7 @@ manually select to use CPU-based feature extraction and matching by setting the
       rig_configurator
       rotation_averager
       sequential_matcher
+      single_view_calibrator
       spatial_matcher
       stereo_fusion
       transitive_matcher
@@ -1143,7 +1145,8 @@ number of subdivisions in each dimension.</p></li>
 extracted images. This is an offline procedure and can be run once, while the
 same vocabulary tree can be reused for other datasets. Note that, as a rule of
 thumb, you should use at least 10-100 times more features than visual words.
-Pre-trained trees can be downloaded from <a class="reference external" href="https://demuc.de/colmap/">https://demuc.de/colmap/</a>.
+Pre-trained trees are downloaded automatically by default and are also
+available on <a class="github reference external" href="https://github.com/colmap/colmap/releases">colmap/colmap</a>.
 This is useful if you want to build a custom tree with a different trade-off
 in terms of precision/recall vs. speed.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">vocab_tree_retriever</span></code>: Perform vocabulary tree based image retrieval.</p></li>
@@ -1175,8 +1178,9 @@ and select the folder containing the sparse model files (<code class="docutils l
 <li><p>The dense point cloud obtained with the <code class="docutils literal notranslate"><span class="pre">stereo_fusion</span></code> can be visualized
 via the COLMAP GUI by importing <code class="docutils literal notranslate"><span class="pre">fused.ply</span></code>: choose
 <code class="docutils literal notranslate"><span class="pre">File</span> <span class="pre">&gt;</span> <span class="pre">Import</span> <span class="pre">Model</span> <span class="pre">from...</span></code> and then select the file <code class="docutils literal notranslate"><span class="pre">fused.ply</span></code>.</p></li>
-<li><p>The dense mesh model <code class="docutils literal notranslate"><span class="pre">meshed-*.ply</span></code> obtained with the <code class="docutils literal notranslate"><span class="pre">poisson_mesher</span></code> or
-the <code class="docutils literal notranslate"><span class="pre">delaunay_mesher</span></code> can currently not be visualized with COLMAP, instead
+<li><p>The dense mesh model <code class="docutils literal notranslate"><span class="pre">meshed-*.ply</span></code> obtained with <code class="docutils literal notranslate"><span class="pre">poisson_mesher</span></code>,
+<code class="docutils literal notranslate"><span class="pre">delaunay_mesher</span></code>, or <code class="docutils literal notranslate"><span class="pre">advancing_front_mesher</span></code> can currently not be
+visualized with COLMAP; instead
 you can use an external viewer, such as Meshlab. Use the <code class="docutils literal notranslate"><span class="pre">mesh_simplifier</span></code>
 command to reduce the mesh size for faster visualization or downstream
 processing. Use the <code class="docutils literal notranslate"><span class="pre">mesh_texturer</span></code> command to produce a textured mesh
@@ -1286,7 +1290,7 @@ with a texture atlas that can be visualized in Meshlab or other 3D viewers.</p><
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   

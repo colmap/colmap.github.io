@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -708,11 +708,11 @@ library is described <a class="reference internal" href="install.html#installati
 start from the <code class="docutils literal notranslate"><span class="pre">src/colmap/tools/example.cc</span></code> code template and implement the desired
 functionality directly as a new binary within COLMAP.</p>
 </section>
-<section id="choosing-between-sift-aliked-and-loma-features">
-<h2>Choosing between SIFT, ALIKED, and LoMa features<a class="headerlink" href="#choosing-between-sift-aliked-and-loma-features" title="Link to this heading">#</a></h2>
-<p>COLMAP supports three feature extraction algorithms: SIFT (default), ALIKED,
-and LoMa (the latter two require ONNX support). Here are some guidelines for
-choosing between them:</p>
+<section id="choosing-between-sift-aliked-loma-and-flexglue-features">
+<h2>Choosing between SIFT, ALIKED, LoMa, and FlexGlue features<a class="headerlink" href="#choosing-between-sift-aliked-loma-and-flexglue-features" title="Link to this heading">#</a></h2>
+<p>COLMAP supports three feature extraction algorithms — SIFT (default), ALIKED,
+and LoMa — as well as FlexGlue for dense-feature neural matching (all neural
+extractors and matchers require ONNX support):</p>
 <ul class="simple">
 <li><p><strong>SIFT</strong> is the most widely tested and robust choice. It works well for
 scenarios with moderate to high view overlap, sufficient scene texture,
@@ -725,6 +725,11 @@ Runtime at build time (<code class="docutils literal notranslate"><span class="p
 <li><p><strong>LoMa</strong> is a learned feature extractor targeting the same difficult
 scenarios as ALIKED, paired with dedicated matchers that trade inference
 cost for matching quality. It also requires ONNX Runtime at build time.</p></li>
+<li><p><strong>FlexGlue</strong> is a neural matcher operating on dense image features that can
+match keypoints from any extractor (and is available as <code class="docutils literal notranslate"><span class="pre">--feature</span> <span class="pre">flexglue</span></code>
+in <code class="docutils literal notranslate"><span class="pre">automatic_reconstructor</span></code>). It delivers the strongest matching quality
+and covisibility filtering on challenging scenes, and requires ONNX Runtime
+(GPU strongly recommended).</p></li>
 </ul>
 <p>SIFT and ALIKED support brute-force matching as well as LightGlue neural
 network-based matching. LightGlue typically produces higher inlier ratios,
@@ -991,7 +996,7 @@ simply continue as follows:</p>
 
 colmap point_triangulator \
     --database_path $PROJECT_PATH/database.db \
-    --image_path $PROJECT_PATH/images
+    --image_path $PROJECT_PATH/images \
     --input_path path/to/manually/created/sparse/model \
     --output_path path/to/triangulated/sparse/model
 </pre></div>
@@ -1063,7 +1068,7 @@ camera centers of a subset or all registered images. The 3D similarity
 transformation between the reconstructed model and the target coordinate frame
 of the geo-registration is determined from these correspondences.</p>
 <p>The geo-registered 3D coordinates can either be extracted from the database
-(tvec_prior field) or from a user specified text file.
+(<code class="docutils literal notranslate"><span class="pre">pose_priors</span></code> table) or from a user specified text file.
 For text-files, the geo-registered 3D coordinates of the camera centers for
 images must be specified with the following format:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">image_name1</span><span class="o">.</span><span class="n">jpg</span> <span class="n">X1</span> <span class="n">Y1</span> <span class="n">Z1</span>
@@ -1471,7 +1476,7 @@ your system, as detailed in the following.</p>
 and recovers to a functional desktop by resetting the card and aborting the
 stereo reconstruction process. The solution is to increase the so-called
 “Timeout Detection &amp; Recovery” (TDR) delay to a larger value. Please, refer to
-the <a class="reference external" href="https://goo.gl/UWKVs6">NVIDIA Nsight documentation</a> or to the <a class="reference external" href="http://www.microsoft.com/whdc/device/display/wddm_timeout.mspx">Microsoft
+the <a class="reference external" href="https://docs.nvidia.com/nsight-visual-studio-edition/reference/index.html">NVIDIA Nsight documentation</a> or to the <a class="reference external" href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/tdr-registry-keys">Microsoft
 documentation</a>
 on how to increase the delay time under Windows. You can increase the delay
 using the following Windows Registry entries:</p>
@@ -1490,8 +1495,8 @@ privileges (e.g., in <code class="docutils literal notranslate"><span class="pre
 <p>The X window system under Linux/Unix has a similar feature and detects response
 problems of the GPU. The easiest solution to avoid timeout problems under the X
 window system is to shut it down and run the stereo reconstruction from the
-command-line. Under Ubuntu, you could first stop X using:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sudo</span> <span class="n">service</span> <span class="n">lightdm</span> <span class="n">stop</span>
+command-line. Under Ubuntu (systemd), you can stop the display manager using:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sudo</span> <span class="n">systemctl</span> <span class="n">stop</span> <span class="n">display</span><span class="o">-</span><span class="n">manager</span>
 </pre></div>
 </div>
 <p>And then run the dense reconstruction code from the command-line:</p>
@@ -1499,7 +1504,7 @@ command-line. Under Ubuntu, you could first stop X using:</p>
 </pre></div>
 </div>
 <p>Finally, you can restart your desktop environment with the following command:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sudo</span> <span class="n">service</span> <span class="n">lightdm</span> <span class="n">start</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sudo</span> <span class="n">systemctl</span> <span class="n">start</span> <span class="n">display</span><span class="o">-</span><span class="n">manager</span>
 </pre></div>
 </div>
 <p>If the dense reconstruction still crashes after these changes, the reason is
@@ -1556,7 +1561,7 @@ probably insufficient GPU memory, as discussed in a separate item in this list.<
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#adjusting-the-options-for-different-reconstruction-scenarios-and-output-quality">Adjusting the options for different reconstruction scenarios and output quality</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#extending-colmap">Extending COLMAP</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choosing-between-sift-aliked-and-loma-features">Choosing between SIFT, ALIKED, and LoMa features</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choosing-between-sift-aliked-loma-and-flexglue-features">Choosing between SIFT, ALIKED, LoMa, and FlexGlue features</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choosing-the-right-camera-model">Choosing the right camera model</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#using-calibration-from-opencv-kalibr-or-other-tools">Using calibration from OpenCV, Kalibr, or other tools</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choosing-between-incremental-global-and-hierarchical-sfm">Choosing between incremental, global, and hierarchical SfM</a></li>
@@ -1634,7 +1639,7 @@ probably insufficient GPU memory, as discussed in a separate item in this list.<
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   

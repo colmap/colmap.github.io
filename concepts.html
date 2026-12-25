@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -698,9 +698,10 @@ measurements at specific timestamps. The most common sensor type is the camera,
 which captures images as its measurements. Other examples include IMUs
 (Inertial Measurement Units), which record acceleration and angular velocity,
 and GNSS receivers, which provide absolute position data.</p>
-<p>Currently, COLMAP supports only cameras and their image measurements, though the
-sensor concept is designed to extend to other types such as IMUs and GNSS for
-future support of multi-modal data fusion.</p>
+<p>Cameras and their image measurements are the primary reconstruction sensors in
+COLMAP, while IMU sensors and inertial preintegration (<code class="docutils literal notranslate"><span class="pre">SensorType::IMU</span></code>) are
+also represented in the sensor/rig data model and inertial module to support
+visual-inertial optimization and multi-modal fusion.</p>
 </section>
 <section id="rigs">
 <span id="id1"></span><h2>Rigs<a class="headerlink" href="#rigs" title="Link to this heading">#</a></h2>
@@ -828,7 +829,7 @@ set of two images—one from each camera—captured at the same moment.</p>
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   

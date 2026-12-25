@@ -49,7 +49,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=dbb761d3"></script>
+    <script src="_static/documentation_options.js?v=e1eed727"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 62292fe (2026-12-24)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 8ec15b5 (2026-12-25)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -847,7 +847,9 @@ pixels of reprojection error and is only updated after global bundle adjustment.
 │   +── image2.jpg
 │   +── ...
 +── sparse
+│   +── rigs.txt
 │   +── cameras.txt
+│   +── frames.txt
 │   +── images.txt
 │   +── points3D.txt
 +── stereo
@@ -868,6 +870,7 @@ pixels of reprojection error and is only updated after global bundle adjustment.
 +── fused.ply
 +── meshed-poisson.ply
 +── meshed-delaunay.ply
++── meshed-advancing-front.ply
 +── textured
 │   +── mesh.ply
 │   +── texture.png
@@ -878,7 +881,8 @@ pixels of reprojection error and is only updated after global bundle adjustment.
 <p>Here, the <code class="docutils literal notranslate"><span class="pre">images</span></code> folder contains the undistorted images, the <code class="docutils literal notranslate"><span class="pre">sparse</span></code> folder
 contains the sparse reconstruction with undistorted cameras, the <code class="docutils literal notranslate"><span class="pre">stereo</span></code> folder
 contains the stereo reconstruction results, <code class="docutils literal notranslate"><span class="pre">fused.ply</span></code>, <code class="docutils literal notranslate"><span class="pre">meshed-poisson.ply</span></code>,
-and <code class="docutils literal notranslate"><span class="pre">meshed-delaunay.ply</span></code> are the results of the fusion and meshing procedure,
+<code class="docutils literal notranslate"><span class="pre">meshed-delaunay.ply</span></code>, and <code class="docutils literal notranslate"><span class="pre">meshed-advancing-front.ply</span></code> are the results of the
+fusion and meshing procedure,
 the <code class="docutils literal notranslate"><span class="pre">textured</span></code> folder contains the textured mesh (<code class="docutils literal notranslate"><span class="pre">mesh.ply</span></code> with per-face UV
 coordinates and <code class="docutils literal notranslate"><span class="pre">texture.png</span></code> with the texture atlas) produced by
 <code class="docutils literal notranslate"><span class="pre">mesh_texturer</span></code>, and <code class="docutils literal notranslate"><span class="pre">run-colmap-geometric.sh</span></code> and
@@ -1019,7 +1023,7 @@ The indices are specified w.r.t. the ordering in the <code class="docutils liter
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 62292fe (2026-12-24)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 8ec15b5 (2026-12-25)</p></div>
       
     </div>
   
