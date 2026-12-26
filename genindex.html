@@ -39,7 +39,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="_static/documentation_options.js?v=337d3d8a"></script>
+    <script src="_static/documentation_options.js?v=0cbcbfda"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
@@ -54,7 +54,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 33ed259 (2026-12-26)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 5bb28a6 (2026-12-26)" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -758,10 +758,10 @@
       </ul></li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Reconstruction.add_point3D_with_id">add_point3D_with_id() (pycolmap.Reconstruction method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.DatabaseCache.add_pose_prior">add_pose_prior() (pycolmap.DatabaseCache method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Rig.add_ref_sensor">add_ref_sensor() (pycolmap.Rig method)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CeresRotationAverager.add_relative_rotation_residual">add_relative_rotation_residual() (pycolmap.CeresRotationAverager method)</a>
@@ -845,7 +845,11 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.apply_rig_config">apply_rig_config() (in module pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraMode.AUTO">AUTO (pycolmap.CameraMode attribute)</a>
+
+      <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode.AUTO">(pycolmap.CameraParamBoundsMode attribute)</a>
 </li>
+      </ul></li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Device.auto">auto (pycolmap.Device attribute)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CeresBundleAdjustmentOptions.auto_select_solver_type">auto_select_solver_type (pycolmap.CeresBundleAdjustmentOptions property)</a>
@@ -861,6 +865,10 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.LomaMatchingOptions.b">b (pycolmap.LomaMatchingOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.LomaMatchingOptions.b128">b128 (pycolmap.LomaMatchingOptions property)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.ba_bound_camera_params">ba_bound_camera_params (pycolmap.IncrementalPipelineOptions property)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.ba_extra_params_prior_weight">ba_extra_params_prior_weight (pycolmap.IncrementalPipelineOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.ba_global_backend">ba_global_backend (pycolmap.IncrementalPipelineOptions property)</a>
 </li>
@@ -1010,6 +1018,10 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentBackend">BundleAdjustmentBackend (class in pycolmap)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions">BundleAdjustmentCameraBoundsOptions (class in pycolmap)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions">BundleAdjustmentCameraPriorOptions (class in pycolmap)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig">BundleAdjustmentConfig (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions">BundleAdjustmentOptions (class in pycolmap)</a>
@@ -1090,6 +1102,8 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.TwoViewGeometry.camera2">camera2 (pycolmap.TwoViewGeometry property)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.camera_bounds">camera_bounds (pycolmap.BundleAdjustmentOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SyntheticDatasetOptions.camera_has_prior_focal_length">camera_has_prior_focal_length (pycolmap.SyntheticDatasetOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SyntheticDatasetOptions.camera_height">camera_height (pycolmap.SyntheticDatasetOptions property)</a>
@@ -1114,6 +1128,8 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.SyntheticDatasetOptions.camera_params">(pycolmap.SyntheticDatasetOptions property)</a>
 </li>
       </ul></li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.camera_prior">camera_prior (pycolmap.BundleAdjustmentOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SyntheticDatasetOptions.camera_width">camera_width (pycolmap.SyntheticDatasetOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraMap">CameraMap (class in pycolmap)</a>
@@ -1121,6 +1137,8 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraMode">CameraMode (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId">CameraModelId (class in pycolmap)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode">CameraParamBoundsMode (class in pycolmap)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.DatabaseCache.cameras">cameras (pycolmap.DatabaseCache property)</a>
 
@@ -1176,6 +1194,10 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.AlikedMatchingOptions.check">(pycolmap.AlikedMatchingOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BruteForceONNXMatchingOptions.check">(pycolmap.BruteForceONNXMatchingOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.check">(pycolmap.BundleAdjustmentCameraBoundsOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions.check">(pycolmap.BundleAdjustmentCameraPriorOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.check">(pycolmap.BundleAdjustmentOptions method)</a>
 </li>
@@ -1851,6 +1873,8 @@
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositioner.extend_parameter_block_ordering">extend_parameter_block_ordering() (pycolmap.GlobalPositioner method)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.extra_params_idxs">extra_params_idxs() (pycolmap.Camera method)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions.extra_params_weight">extra_params_weight (pycolmap.BundleAdjustmentCameraPriorOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.FeatureExtractor.extract">extract() (pycolmap.FeatureExtractor method)</a>
 </li>
@@ -2870,17 +2894,21 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.RANSACOptions.max_error">(pycolmap.RANSACOptions property)</a>
 </li>
       </ul></li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.max_extra_param">max_extra_param (pycolmap.IncrementalMapperOptions property)</a>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.max_extra_param">max_extra_param (pycolmap.BundleAdjustmentCameraBoundsOptions property)</a>
 
       <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.max_extra_param">(pycolmap.IncrementalMapperOptions property)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.max_extra_param">(pycolmap.IncrementalPipelineOptions property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalTriangulatorOptions.max_extra_param">(pycolmap.IncrementalTriangulatorOptions property)</a>
 </li>
       </ul></li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.max_focal_length_ratio">max_focal_length_ratio (pycolmap.IncrementalMapperOptions property)</a>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.max_focal_length_ratio">max_focal_length_ratio (pycolmap.BundleAdjustmentCameraBoundsOptions property)</a>
 
       <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.max_focal_length_ratio">(pycolmap.IncrementalMapperOptions property)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.max_focal_length_ratio">(pycolmap.IncrementalPipelineOptions property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalTriangulatorOptions.max_focal_length_ratio">(pycolmap.IncrementalTriangulatorOptions property)</a>
@@ -3018,6 +3046,10 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.BACovarianceOptions.mergedict">(pycolmap.BACovarianceOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BruteForceONNXMatchingOptions.mergedict">(pycolmap.BruteForceONNXMatchingOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.mergedict">(pycolmap.BundleAdjustmentCameraBoundsOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions.mergedict">(pycolmap.BundleAdjustmentCameraPriorOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.mergedict">(pycolmap.BundleAdjustmentConfig method)</a>
 </li>
@@ -3206,9 +3238,11 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.TwoViewGeometryOptions.min_E_F_inlier_ratio">min_E_F_inlier_ratio (pycolmap.TwoViewGeometryOptions property)</a>
 </li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.min_focal_length_ratio">min_focal_length_ratio (pycolmap.IncrementalMapperOptions property)</a>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.min_focal_length_ratio">min_focal_length_ratio (pycolmap.BundleAdjustmentCameraBoundsOptions property)</a>
 
       <ul>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapperOptions.min_focal_length_ratio">(pycolmap.IncrementalMapperOptions property)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalPipelineOptions.min_focal_length_ratio">(pycolmap.IncrementalPipelineOptions property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalTriangulatorOptions.min_focal_length_ratio">(pycolmap.IncrementalTriangulatorOptions property)</a>
@@ -3286,6 +3320,8 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.logging.minloglevel">minloglevel (pycolmap.logging attribute)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.mode">mode (pycolmap.BundleAdjustmentCameraBoundsOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.model">model (pycolmap.Camera property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.model_name">model_name (pycolmap.Camera property)</a>
@@ -3347,6 +3383,8 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.CameraMode.name">(pycolmap.CameraMode property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId.name">(pycolmap.CameraModelId property)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode.name">(pycolmap.CameraParamBoundsMode property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CameraSource.name">(pycolmap.CameraSource property)</a>
 </li>
@@ -3579,6 +3617,8 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.IncrementalMapper.num_reg_images_per_camera">num_reg_images_per_camera (pycolmap.IncrementalMapper property)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary.num_reprojection_observations">num_reprojection_observations (pycolmap.BundleAdjustmentSummary property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentSummary.num_residuals">num_residuals (pycolmap.BundleAdjustmentSummary property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.num_residuals">num_residuals() (pycolmap.BundleAdjustmentConfig method)</a>
@@ -3677,16 +3717,20 @@
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.SiftExtractionOptions.octave_resolution">octave_resolution (pycolmap.SiftExtractionOptions property)</a>
 </li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode.OFF">OFF (pycolmap.CameraParamBoundsMode attribute)</a>
+</li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode.ON">ON (pycolmap.CameraParamBoundsMode attribute)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Database.open">open() (pycolmap.Database static method)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId.OPENCV">OPENCV (pycolmap.CameraModelId attribute)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId.OPENCV_FISHEYE">OPENCV_FISHEYE (pycolmap.CameraModelId attribute)</a>
 </li>
-      <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_points">optimize_points (pycolmap.GlobalPositionerOptions property)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_points">optimize_points (pycolmap.GlobalPositionerOptions property)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_positions">optimize_positions (pycolmap.GlobalPositionerOptions property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.GlobalPositionerOptions.optimize_scales">optimize_scales (pycolmap.GlobalPositionerOptions property)</a>
@@ -3729,6 +3773,8 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.Sim3d.params">(pycolmap.Sim3d property)</a>
 </li>
       </ul></li>
+      <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.params_bounds">params_bounds() (pycolmap.Camera method)</a>
+</li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.params_info">params_info (pycolmap.Camera property)</a>
 </li>
       <li><a href="pycolmap/pycolmap.html#pycolmap.Camera.params_to_string">params_to_string() (pycolmap.Camera method)</a>
@@ -4530,6 +4576,10 @@
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BruteForceONNXMatchingOptions.summary">(pycolmap.BruteForceONNXMatchingOptions method)</a>
 </li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.summary">(pycolmap.BundleAdjustmentCameraBoundsOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions.summary">(pycolmap.BundleAdjustmentCameraPriorOptions method)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.summary">(pycolmap.BundleAdjustmentConfig method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentOptions.summary">(pycolmap.BundleAdjustmentOptions method)</a>
@@ -4777,6 +4827,10 @@
         <li><a href="pycolmap/pycolmap.html#pycolmap.BACovarianceOptions.todict">(pycolmap.BACovarianceOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BruteForceONNXMatchingOptions.todict">(pycolmap.BruteForceONNXMatchingOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraBoundsOptions.todict">(pycolmap.BundleAdjustmentCameraBoundsOptions method)</a>
+</li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentCameraPriorOptions.todict">(pycolmap.BundleAdjustmentCameraPriorOptions method)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.BundleAdjustmentConfig.todict">(pycolmap.BundleAdjustmentConfig method)</a>
 </li>
@@ -5152,6 +5206,8 @@
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CameraModelId.value">(pycolmap.CameraModelId property)</a>
 </li>
+        <li><a href="pycolmap/pycolmap.html#pycolmap.CameraParamBoundsMode.value">(pycolmap.CameraParamBoundsMode property)</a>
+</li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.CameraSource.value">(pycolmap.CameraSource property)</a>
 </li>
         <li><a href="pycolmap/pycolmap.html#pycolmap.Device.value">(pycolmap.Device property)</a>
@@ -5433,7 +5489,7 @@
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 33ed259 (2026-12-26)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 5bb28a6 (2026-12-26)</p></div>
       
     </div>
   
