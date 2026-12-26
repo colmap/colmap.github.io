@@ -47,7 +47,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
 
-    <script src="../_static/documentation_options.js?v=f9b7d841"></script>
+    <script src="../_static/documentation_options.js?v=337d3d8a"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -64,7 +64,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="4.3.0.dev0 | 1aec336 (2026-12-26)" />
+  <meta name="docsearch:version" content="4.3.0.dev0 | 33ed259 (2026-12-26)" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -4178,6 +4178,140 @@ are part of a 3D point track. (int, default: 0)</p>
 </dd></dl>
 
 <dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">AlikedExtractionOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedExtractionOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedExtractionOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedExtractionOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.max_num_features">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">max_num_features</span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.max_num_features" title="Link to this definition">#</a></dt>
+<dd><p>Maximum number of features to detect, keeping higher-score features. (int, default: 2048)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.min_score">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_score</span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.min_score" title="Link to this definition">#</a></dt>
+<dd><p>Minimum score threshold for keypoint detection. (float, default: 0.2)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.n16rot_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n16rot_model_path</span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.n16rot_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model file for the n16rot ALIKED extractor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-n16rot.onnx;aliked-n16rot.onnx;39c423d0a6f03d39ec89d3d1d61853765c2fb6a8b8381376c703e5758778a547">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.n32_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n32_model_path</span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.n32_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model file for the n32 ALIKED extractor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-n32.onnx;aliked-n32.onnx;a077728a02d2de1a775c66df6de8cfeb7c6b51ca57572c64c680131c988c8b3c">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedExtractionOptions" title="pycolmap.AlikedExtractionOptions"><span class="pre">pycolmap.AlikedExtractionOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedExtractionOptions" title="pycolmap.AlikedExtractionOptions"><span class="pre">pycolmap.AlikedExtractionOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedExtractionOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedExtractionOptions" title="pycolmap.AlikedExtractionOptions"><span class="pre">pycolmap.AlikedExtractionOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.AlikedExtractionOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">LomaExtractionOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.LomaExtractionOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaExtractionOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaExtractionOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaExtractionOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.max_num_features">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">max_num_features</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.max_num_features" title="Link to this definition">#</a></dt>
+<dd><p>Number of keypoints to detect. Recommended is to use either 2048 or 4096. (int, default: 2048)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.min_score">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_score</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.min_score" title="Link to this definition">#</a></dt>
+<dd><p>Minimum score threshold for keypoint detection. (float, default: 0.0)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.use_bf16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">use_bf16</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.use_bf16" title="Link to this definition">#</a></dt>
+<dd><p>Whether to use the bf16 descriptor variant on CUDA GPUs with compute capability 8.0 or newer (only affects LOMA_B; falls back to fp32 otherwise). (bool, default: False)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.use_fast_resize">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">use_fast_resize</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.use_fast_resize" title="Link to this definition">#</a></dt>
+<dd><p>Whether to downsize each image to the descriptor’s fixed input resolution with a fast bilinear resample instead of a higher-quality filtered resize. ~2-3x faster on high-resolution images, at a small AUC cost visible only at the tightest rotation-error thresholds. (bool, default: False)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.detector_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">detector_model_path</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.detector_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model file for the LoMa detector (shared across all variants). (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_detector.onnx;loma_detector.onnx;b6af99c5e730034ac9b675d1ebe05d0679af4569a3c26f10a6a50f91e02dc512">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.descriptor_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">descriptor_model_path</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.descriptor_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the fp32 ONNX model file for the LOMA_B descriptor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_g.onnx;loma_descriptor_dedode_g.onnx;5a7b9eaf7425d4513c5d7feae86080bae7ed3aceae7fb1b9f059d0752e2ad564">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.descriptor_model_path_bf16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">descriptor_model_path_bf16</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.descriptor_model_path_bf16" title="Link to this definition">#</a></dt>
+<dd><p>Path to the bf16 ONNX model file for the LOMA_B descriptor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_g_bf16.onnx;loma_descriptor_dedode_g_bf16.onnx;679b3ead5385b2bf0424548ed027edd48f96eb8b7cddcb42344e899cf0d97e7b">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.descriptor_b128_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">descriptor_b128_model_path</span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.descriptor_b128_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model file for the LOMA_B128 descriptor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_b.onnx;loma_descriptor_dedode_b.onnx;82660a364299013618fe649092ebc4f617559f6a77e1ab5a3412be62a47ddc2d">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaExtractionOptions" title="pycolmap.LomaExtractionOptions"><span class="pre">pycolmap.LomaExtractionOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaExtractionOptions" title="pycolmap.LomaExtractionOptions"><span class="pre">pycolmap.LomaExtractionOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaExtractionOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaExtractionOptions" title="pycolmap.LomaExtractionOptions"><span class="pre">pycolmap.LomaExtractionOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.LomaExtractionOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
 <dt class="sig sig-object py" id="pycolmap.FeatureExtractionOptions">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">FeatureExtractionOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.FeatureExtractionOptions" title="Link to this definition">#</a></dt>
 <dd><p>Overloaded function.</p>
@@ -4222,6 +4356,18 @@ are part of a 3D point track. (int, default: 0)</p>
 <dd><p>(SiftExtractionOptions, default: SiftExtractionOptions(max_num_features=8192, first_octave=-1, num_octaves=4, octave_resolution=3, peak_threshold=0.006666666666666667, edge_threshold=10.0, estimate_affine_shape=False, max_num_orientations=2, upright=False, darkness_adaptivity=False, domain_size_pooling=False, dsp_min_scale=0.16666666666666666, dsp_max_scale=3.0, dsp_num_scales=10, normalization=Normalization.L1_ROOT))</p>
 </dd></dl>
 
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FeatureExtractionOptions.aliked">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">aliked</span></span><a class="headerlink" href="#pycolmap.FeatureExtractionOptions.aliked" title="Link to this definition">#</a></dt>
+<dd><p>(AlikedExtractionOptions, default: AlikedExtractionOptions(max_num_features=2048, min_score=0.2, n16rot_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-n16rot.onnx;aliked-n16rot.onnx;39c423d0a6f03d39ec89d3d1d61853765c2fb6a8b8381376c703e5758778a547">colmap/colmap</a>’, n32_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-n32.onnx;aliked-n32.onnx;a077728a02d2de1a775c66df6de8cfeb7c6b51ca57572c64c680131c988c8b3c">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FeatureExtractionOptions.loma">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">loma</span></span><a class="headerlink" href="#pycolmap.FeatureExtractionOptions.loma" title="Link to this definition">#</a></dt>
+<dd><p>(LomaExtractionOptions, default: LomaExtractionOptions(max_num_features=2048, min_score=0.0, use_bf16=False, use_fast_resize=False, detector_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_detector.onnx;loma_detector.onnx;b6af99c5e730034ac9b675d1ebe05d0679af4569a3c26f10a6a50f91e02dc512">colmap/colmap</a>’, descriptor_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_g.onnx;loma_descriptor_dedode_g.onnx;5a7b9eaf7425d4513c5d7feae86080bae7ed3aceae7fb1b9f059d0752e2ad564">colmap/colmap</a>’, descriptor_model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_g_bf16.onnx;loma_descriptor_dedode_g_bf16.onnx;679b3ead5385b2bf0424548ed027edd48f96eb8b7cddcb42344e899cf0d97e7b">colmap/colmap</a>’, descriptor_b128_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_descriptor_dedode_b.onnx;loma_descriptor_dedode_b.onnx;82660a364299013618fe649092ebc4f617559f6a77e1ab5a3412be62a47ddc2d">colmap/colmap</a>’))</p>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.FeatureExtractionOptions.requires_rgb">
 <span class="sig-name descname"><span class="pre">requires_rgb</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FeatureExtractionOptions" title="pycolmap.FeatureExtractionOptions"><span class="pre">pycolmap.FeatureExtractionOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.FeatureExtractionOptions.requires_rgb" title="Link to this definition">#</a></dt>
@@ -4263,6 +4409,12 @@ are part of a 3D point track. (int, default: 0)</p>
 <dt class="sig sig-object py" id="pycolmap.FeatureExtractor">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">FeatureExtractor</span></span><a class="headerlink" href="#pycolmap.FeatureExtractor" title="Link to this definition">#</a></dt>
 <dd><dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FeatureExtractor.is_supported">
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_supported</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FeatureExtractorType" title="pycolmap.FeatureExtractorType"><span class="pre">pycolmap.FeatureExtractorType</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.FeatureExtractor.is_supported" title="Link to this definition">#</a></dt>
+<dd><p>Whether the given feature extractor type is supported in this build.</p>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.FeatureExtractor.create">
 <span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">create</span></span><span class="sig-paren">(</span>
 
@@ -4404,6 +4556,367 @@ are part of a 3D point track. (int, default: 0)</p>
 </dd></dl>
 
 <dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">BruteForceONNXMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.BruteForceONNXMatchingOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.BruteForceONNXMatchingOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.BruteForceONNXMatchingOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.min_cossim">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_cossim</span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.min_cossim" title="Link to this definition">#</a></dt>
+<dd><p>Minimum cosine similarity for a match to be considered valid. (float, default: 0.85)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.max_ratio">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">max_ratio</span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.max_ratio" title="Link to this definition">#</a></dt>
+<dd><p>Maximum ratio for Lowe’s ratio test. (float, default: 1.0)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.cross_check">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">cross_check</span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.cross_check" title="Link to this definition">#</a></dt>
+<dd><p>Enable cross-checking (mutual nearest neighbor). (bool, default: True)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">model_path</span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model file. (str, default: ‘’)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BruteForceONNXMatchingOptions" title="pycolmap.BruteForceONNXMatchingOptions"><span class="pre">pycolmap.BruteForceONNXMatchingOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BruteForceONNXMatchingOptions" title="pycolmap.BruteForceONNXMatchingOptions"><span class="pre">pycolmap.BruteForceONNXMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.BruteForceONNXMatchingOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.BruteForceONNXMatchingOptions" title="pycolmap.BruteForceONNXMatchingOptions"><span class="pre">pycolmap.BruteForceONNXMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.BruteForceONNXMatchingOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">LightGlueONNXMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LightGlueONNXMatchingOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LightGlueONNXMatchingOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LightGlueONNXMatchingOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.min_score">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_score</span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.min_score" title="Link to this definition">#</a></dt>
+<dd><p>Minimum match score threshold. (float, default: 0.1)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">model_path</span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the LightGlue ONNX model file. (str, default: ‘’)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LightGlueONNXMatchingOptions" title="pycolmap.LightGlueONNXMatchingOptions"><span class="pre">pycolmap.LightGlueONNXMatchingOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LightGlueONNXMatchingOptions" title="pycolmap.LightGlueONNXMatchingOptions"><span class="pre">pycolmap.LightGlueONNXMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LightGlueONNXMatchingOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LightGlueONNXMatchingOptions" title="pycolmap.LightGlueONNXMatchingOptions"><span class="pre">pycolmap.LightGlueONNXMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.LightGlueONNXMatchingOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">AlikedMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedMatchingOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedMatchingOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.AlikedMatchingOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.brute_force">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">brute_force</span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.brute_force" title="Link to this definition">#</a></dt>
+<dd><p>Brute-force matching options. (BruteForceONNXMatchingOptions, default: BruteForceONNXMatchingOptions(min_cossim=0.85, max_ratio=1.0, cross_check=True, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/bruteforce-matcher.onnx;bruteforce-matcher.onnx;3c1282f96d83f5ffc861a873298d08bbe5219f59af59223f5ceab5c41a182a47">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.lightglue">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">lightglue</span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.lightglue" title="Link to this definition">#</a></dt>
+<dd><p>LightGlue matching options. (LightGlueONNXMatchingOptions, default: LightGlueONNXMatchingOptions(min_score=0.1, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-lightglue.onnx;aliked-lightglue.onnx;b9a5de7204648b18a8cf5dcac819f9d30de1a5961ef03756803c8b86c2dceb8d">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedMatchingOptions" title="pycolmap.AlikedMatchingOptions"><span class="pre">pycolmap.AlikedMatchingOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedMatchingOptions" title="pycolmap.AlikedMatchingOptions"><span class="pre">pycolmap.AlikedMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.AlikedMatchingOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.AlikedMatchingOptions" title="pycolmap.AlikedMatchingOptions"><span class="pre">pycolmap.AlikedMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.AlikedMatchingOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">LomaVariantMatcherOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaVariantMatcherOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaVariantMatcherOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaVariantMatcherOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions.model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">model_path</span></span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions.model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the fp32 ONNX model file for this variant. (str, default: ‘’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions.model_path_bf16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">model_path_bf16</span></span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions.model_path_bf16" title="Link to this definition">#</a></dt>
+<dd><p>Path to the bf16 ONNX model file for this variant. (str, default: ‘’)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaVariantMatcherOptions" title="pycolmap.LomaVariantMatcherOptions"><span class="pre">pycolmap.LomaVariantMatcherOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaVariantMatcherOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaVariantMatcherOptions" title="pycolmap.LomaVariantMatcherOptions"><span class="pre">pycolmap.LomaVariantMatcherOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.LomaVariantMatcherOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">LomaMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.LomaMatchingOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaMatchingOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaMatchingOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.LomaMatchingOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.min_score">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_score</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.min_score" title="Link to this definition">#</a></dt>
+<dd><p>Matching filter, matches LG. (float, default: 0.1)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.use_bf16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">use_bf16</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.use_bf16" title="Link to this definition">#</a></dt>
+<dd><p>Whether to use the bf16 matcher variant on CUDA GPUs with compute capability 8.0 or newer (falls back to fp32 otherwise). (bool, default: False)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.b">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">b</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.b" title="Link to this definition">#</a></dt>
+<dd><p>LOMA_B model paths. (LomaVariantMatcherOptions, default: LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B.onnx;loma_matcher_B.onnx;ba5a2773b29cace19f1240e14e5a080cca3eaf9f69a7adb829a1d470557001c7">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B_bf16.onnx;loma_matcher_B_bf16.onnx;e61751cdbac6f305efa0d5b2ddc8f8c8e095b1b7196bfac3ed8d4e29b007f625">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.b128">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">b128</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.b128" title="Link to this definition">#</a></dt>
+<dd><p>LOMA_B128 model paths. (LomaVariantMatcherOptions, default: LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B128.onnx;loma_matcher_B128.onnx;e71ad490d13713374433a7ef99a7b4f4877d09338e40f347b7e64cc90150ee16">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B128_bf16.onnx;loma_matcher_B128_bf16.onnx;7dec0563c0955400a7bef18ba0c62a70772c9c5c3bf2734372c32de5f1876c32">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.r">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">r</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.r" title="Link to this definition">#</a></dt>
+<dd><p>LOMA_R model paths. (LomaVariantMatcherOptions, default: LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_R.onnx;loma_matcher_R.onnx;6c55247068568861d983b6005d9c401a4c62b8f8ea75d1a6925f13b0211407b5">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_R_bf16.onnx;loma_matcher_R_bf16.onnx;172d214a91e5c12126acc7c7c66804c22ec47b9a8fc572b10ba9711714386e43">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.l">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">l</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.l" title="Link to this definition">#</a></dt>
+<dd><p>LOMA_L model paths. (LomaVariantMatcherOptions, default: LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_L.onnx;loma_matcher_L.onnx;918da5427f37c3d9e05264a58a4d05729f87d459c3d5d69add7ce72eeacea66d">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_L_bf16.onnx;loma_matcher_L_bf16.onnx;bab859300bbec88af30705021356f526a374d48ac7917b135d979686ade0ed23">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.g">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">g</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.g" title="Link to this definition">#</a></dt>
+<dd><p>LOMA_G model paths. (LomaVariantMatcherOptions, default: LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_G.onnx;loma_matcher_G.onnx;62134cde779ed1031982c13c2c1952ed14856d715e97072364821a91f6276cf9">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_G_bf16.onnx;loma_matcher_G_bf16.onnx;2d21420e1e0e3bcd085cd9a7d33be1f990e820d6b13ffbbddc73d9d04713b6c6">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.brute_force">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">brute_force</span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.brute_force" title="Link to this definition">#</a></dt>
+<dd><p>Brute-force matching options. (BruteForceONNXMatchingOptions, default: BruteForceONNXMatchingOptions(min_cossim=0.85, max_ratio=1.0, cross_check=True, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/bruteforce-matcher.onnx;bruteforce-matcher.onnx;3c1282f96d83f5ffc861a873298d08bbe5219f59af59223f5ceab5c41a182a47">colmap/colmap</a>’))</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaMatchingOptions" title="pycolmap.LomaMatchingOptions"><span class="pre">pycolmap.LomaMatchingOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaMatchingOptions" title="pycolmap.LomaMatchingOptions"><span class="pre">pycolmap.LomaMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.LomaMatchingOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.LomaMatchingOptions" title="pycolmap.LomaMatchingOptions"><span class="pre">pycolmap.LomaMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.LomaMatchingOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">FlexGlueMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions" title="Link to this definition">#</a></dt>
+<dd><p>Overloaded function.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.FlexGlueMatchingOptions)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.FlexGlueMatchingOptions,</span> <span class="pre">arg0:</span> <span class="pre">dict)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__init__(self:</span> <span class="pre">pycolmap.FlexGlueMatchingOptions,</span> <span class="pre">**kwargs)</span> <span class="pre">→</span> <span class="pre">None</span></code></p></li>
+</ol>
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.image_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">image_path</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.image_path" title="Link to this definition">#</a></dt>
+<dd><p>Root folder of the images (required), which are read during matching to compute the dense features. (str, default: ‘’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.filter_threshold">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">filter_threshold</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.filter_threshold" title="Link to this definition">#</a></dt>
+<dd><p>Minimum match confidence (geometric mean of the confidences of both matching directions). (float, default: 0.1)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.max_distance_px">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">max_distance_px</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.max_distance_px" title="Link to this definition">#</a></dt>
+<dd><p>Maximum distance between a keypoint and the predicted correspondence of its mutual nearest neighbor, averaged over both matching directions, in pixels of the resized descriptor input (512x512 by default). Non-positive values disable the check. (float, default: 3.0)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.min_covisibility">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">min_covisibility</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.min_covisibility" title="Link to this definition">#</a></dt>
+<dd><p>Reject all matches of a pair whose covisibility score is below this value (0 disables it). (float, default: 0.5)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.early_stop_decay">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">early_stop_decay</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.early_stop_decay" title="Link to this definition">#</a></dt>
+<dd><p>Early stopping of non-covisible pairs: reject the pair after layer k if its covisibility score is below min_covisibility * (1 - early_stop_decay)^(9 - k). 1 disables it. (float, default: 0.5)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.feature_cache_size">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">feature_cache_size</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.feature_cache_size" title="Link to this definition">#</a></dt>
+<dd><p>Maximum number of images whose dense features are cached in memory, on the GPU if the models run on a CUDA GPU (~4MB per image). (int, default: 128)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.descriptor_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">descriptor_model_path</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.descriptor_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model of the dense descriptor. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_descriptor.onnx;flexglue_descriptor.onnx;93fab8a4ccde1b7331640915357d96cff0929ea87134872f37f7b0150d9914ff">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.matcher_model_path">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">matcher_model_path</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.matcher_model_path" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model of the matcher. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_matcher_early_stop.onnx;flexglue_matcher_early_stop.onnx;c86714cd8ffac70c17ee48c346270497e21846831336e12d307390591aa12ea7">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.matcher_model_path_fp16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">matcher_model_path_fp16</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.matcher_model_path_fp16" title="Link to this definition">#</a></dt>
+<dd><p>Path to the ONNX model of the matcher with float16 transformer layers, used on CUDA GPUs. (str, default: ‘<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_matcher_early_stop_fp16.onnx;flexglue_matcher_early_stop_fp16.onnx;01286e692e6396cdfe6eaf5944d3af60752f5043275b338a6419a97efa339e20">colmap/colmap</a>’)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.use_fp16">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">use_fp16</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.use_fp16" title="Link to this definition">#</a></dt>
+<dd><p>Whether to use the float16 matcher on CUDA GPUs with compute capability 7.0 or newer (falls back to float32 otherwise). (bool, default: True)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.num_workers_per_gpu">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">num_workers_per_gpu</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.num_workers_per_gpu" title="Link to this definition">#</a></dt>
+<dd><p>Number of matching worker threads per CUDA GPU that share one FlexGlue matcher instance. (int, default: 4)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.num_inferences_per_gpu">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">num_inferences_per_gpu</span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.num_inferences_per_gpu" title="Link to this definition">#</a></dt>
+<dd><p>Maximum number of concurrent ONNX model inferences per CUDA GPU across the shared worker threads. (int, default: 2)</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.check">
+<span class="sig-name descname"><span class="pre">check</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FlexGlueMatchingOptions" title="pycolmap.FlexGlueMatchingOptions"><span class="pre">pycolmap.FlexGlueMatchingOptions</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.check" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FlexGlueMatchingOptions" title="pycolmap.FlexGlueMatchingOptions"><span class="pre">pycolmap.FlexGlueMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.summary" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.mergedict">
+<span class="sig-name descname"><span class="pre">mergedict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.mergedict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FlexGlueMatchingOptions.todict">
+<span class="sig-name descname"><span class="pre">todict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FlexGlueMatchingOptions" title="pycolmap.FlexGlueMatchingOptions"><span class="pre">pycolmap.FlexGlueMatchingOptions</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">recursive</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="headerlink" href="#pycolmap.FlexGlueMatchingOptions.todict" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
 <dt class="sig sig-object py" id="pycolmap.SiftMatchingOptions">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">SiftMatchingOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#pycolmap.SiftMatchingOptions" title="Link to this definition">#</a></dt>
 <dd><p>Overloaded function.</p>
@@ -4434,6 +4947,12 @@ are part of a 3D point track. (int, default: 0)</p>
 <dt class="sig sig-object py" id="pycolmap.SiftMatchingOptions.cpu_brute_force_matcher">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">cpu_brute_force_matcher</span></span><a class="headerlink" href="#pycolmap.SiftMatchingOptions.cpu_brute_force_matcher" title="Link to this definition">#</a></dt>
 <dd><p>Whether to use brute-force instead of faiss based CPU matching. (bool, default: False)</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.SiftMatchingOptions.lightglue">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">lightglue</span></span><a class="headerlink" href="#pycolmap.SiftMatchingOptions.lightglue" title="Link to this definition">#</a></dt>
+<dd><p>LightGlue matching options. (LightGlueONNXMatchingOptions, default: LightGlueONNXMatchingOptions(min_score=0.1, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/sift-lightglue.onnx;sift-lightglue.onnx;e0500228472b43f92b3d36881a09b3310d3b058b56187b246cc7b9ab6429096e">colmap/colmap</a>’))</p>
 </dd></dl>
 
 <dl class="py method">
@@ -4524,7 +5043,25 @@ are part of a 3D point track. (int, default: 0)</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="pycolmap.FeatureMatchingOptions.sift">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sift</span></span><a class="headerlink" href="#pycolmap.FeatureMatchingOptions.sift" title="Link to this definition">#</a></dt>
-<dd><p>(SiftMatchingOptions, default: SiftMatchingOptions(max_ratio=0.8, max_distance=0.7, cross_check=True, cpu_brute_force_matcher=False))</p>
+<dd><p>(SiftMatchingOptions, default: SiftMatchingOptions(max_ratio=0.8, max_distance=0.7, cross_check=True, cpu_brute_force_matcher=False, lightglue=LightGlueONNXMatchingOptions(min_score=0.1, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/sift-lightglue.onnx;sift-lightglue.onnx;e0500228472b43f92b3d36881a09b3310d3b058b56187b246cc7b9ab6429096e">colmap/colmap</a>’)))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FeatureMatchingOptions.aliked">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">aliked</span></span><a class="headerlink" href="#pycolmap.FeatureMatchingOptions.aliked" title="Link to this definition">#</a></dt>
+<dd><p>(AlikedMatchingOptions, default: AlikedMatchingOptions(brute_force=BruteForceONNXMatchingOptions(min_cossim=0.85, max_ratio=1.0, cross_check=True, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/bruteforce-matcher.onnx;bruteforce-matcher.onnx;3c1282f96d83f5ffc861a873298d08bbe5219f59af59223f5ceab5c41a182a47">colmap/colmap</a>’), lightglue=LightGlueONNXMatchingOptions(min_score=0.1, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/aliked-lightglue.onnx;aliked-lightglue.onnx;b9a5de7204648b18a8cf5dcac819f9d30de1a5961ef03756803c8b86c2dceb8d">colmap/colmap</a>’)))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FeatureMatchingOptions.loma">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">loma</span></span><a class="headerlink" href="#pycolmap.FeatureMatchingOptions.loma" title="Link to this definition">#</a></dt>
+<dd><p>(LomaMatchingOptions, default: LomaMatchingOptions(min_score=0.1, use_bf16=False, b=LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B.onnx;loma_matcher_B.onnx;ba5a2773b29cace19f1240e14e5a080cca3eaf9f69a7adb829a1d470557001c7">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B_bf16.onnx;loma_matcher_B_bf16.onnx;e61751cdbac6f305efa0d5b2ddc8f8c8e095b1b7196bfac3ed8d4e29b007f625">colmap/colmap</a>’), b128=LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B128.onnx;loma_matcher_B128.onnx;e71ad490d13713374433a7ef99a7b4f4877d09338e40f347b7e64cc90150ee16">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_B128_bf16.onnx;loma_matcher_B128_bf16.onnx;7dec0563c0955400a7bef18ba0c62a70772c9c5c3bf2734372c32de5f1876c32">colmap/colmap</a>’), r=LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_R.onnx;loma_matcher_R.onnx;6c55247068568861d983b6005d9c401a4c62b8f8ea75d1a6925f13b0211407b5">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_R_bf16.onnx;loma_matcher_R_bf16.onnx;172d214a91e5c12126acc7c7c66804c22ec47b9a8fc572b10ba9711714386e43">colmap/colmap</a>’), l=LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_L.onnx;loma_matcher_L.onnx;918da5427f37c3d9e05264a58a4d05729f87d459c3d5d69add7ce72eeacea66d">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_L_bf16.onnx;loma_matcher_L_bf16.onnx;bab859300bbec88af30705021356f526a374d48ac7917b135d979686ade0ed23">colmap/colmap</a>’), g=LomaVariantMatcherOptions(model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_G.onnx;loma_matcher_G.onnx;62134cde779ed1031982c13c2c1952ed14856d715e97072364821a91f6276cf9">colmap/colmap</a>’, model_path_bf16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-loma-v1.0.0/loma_matcher_G_bf16.onnx;loma_matcher_G_bf16.onnx;2d21420e1e0e3bcd085cd9a7d33be1f990e820d6b13ffbbddc73d9d04713b6c6">colmap/colmap</a>’), brute_force=BruteForceONNXMatchingOptions(min_cossim=0.85, max_ratio=1.0, cross_check=True, model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/3.13.0/bruteforce-matcher.onnx;bruteforce-matcher.onnx;3c1282f96d83f5ffc861a873298d08bbe5219f59af59223f5ceab5c41a182a47">colmap/colmap</a>’)))</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pycolmap.FeatureMatchingOptions.flexglue">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">flexglue</span></span><a class="headerlink" href="#pycolmap.FeatureMatchingOptions.flexglue" title="Link to this definition">#</a></dt>
+<dd><p>(FlexGlueMatchingOptions, default: FlexGlueMatchingOptions(image_path=’’, filter_threshold=0.1, max_distance_px=3.0, min_covisibility=0.5, early_stop_decay=0.5, feature_cache_size=128, descriptor_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_descriptor.onnx;flexglue_descriptor.onnx;93fab8a4ccde1b7331640915357d96cff0929ea87134872f37f7b0150d9914ff">colmap/colmap</a>’, matcher_model_path=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_matcher_early_stop.onnx;flexglue_matcher_early_stop.onnx;c86714cd8ffac70c17ee48c346270497e21846831336e12d307390591aa12ea7">colmap/colmap</a>’, matcher_model_path_fp16=’<a class="github reference external" href="https://github.com/colmap/colmap/releases/download/models-flexglue-v0.1/flexglue_matcher_early_stop_fp16.onnx;flexglue_matcher_early_stop_fp16.onnx;01286e692e6396cdfe6eaf5944d3af60752f5043275b338a6419a97efa339e20">colmap/colmap</a>’, use_fp16=True, num_workers_per_gpu=4, num_inferences_per_gpu=2))</p>
 </dd></dl>
 
 <dl class="py method">
@@ -4553,6 +5090,12 @@ are part of a 3D point track. (int, default: 0)</p>
 <dt class="sig sig-object py" id="pycolmap.FeatureMatcher">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pycolmap.</span></span><span class="sig-name descname"><span class="pre">FeatureMatcher</span></span><a class="headerlink" href="#pycolmap.FeatureMatcher" title="Link to this definition">#</a></dt>
 <dd><dl class="py method">
+<dt class="sig sig-object py" id="pycolmap.FeatureMatcher.is_supported">
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_supported</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pycolmap.FeatureMatcherType" title="pycolmap.FeatureMatcherType"><span class="pre">pycolmap.FeatureMatcherType</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pycolmap.FeatureMatcher.is_supported" title="Link to this definition">#</a></dt>
+<dd><p>Whether the given feature matcher type is supported in this build.</p>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="pycolmap.FeatureMatcher.create">
 <span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">create</span></span><span class="sig-paren">(</span>
 
@@ -15817,6 +16360,32 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftExtractionOptions.todict"><code class="docutils literal notranslate"><span class="pre">SiftExtractionOptions.todict()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.max_num_features"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.max_num_features</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.min_score"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.min_score</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.n16rot_model_path"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.n16rot_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.n32_model_path"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.n32_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.check"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.summary"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedExtractionOptions.todict"><code class="docutils literal notranslate"><span class="pre">AlikedExtractionOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.max_num_features"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.max_num_features</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.min_score"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.min_score</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.use_bf16"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.use_bf16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.use_fast_resize"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.use_fast_resize</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.detector_model_path"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.detector_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.descriptor_model_path"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.descriptor_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.descriptor_model_path_bf16"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.descriptor_model_path_bf16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.descriptor_b128_model_path"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.descriptor_b128_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.check"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.summary"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaExtractionOptions.todict"><code class="docutils literal notranslate"><span class="pre">LomaExtractionOptions.todict()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.type"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.type</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.max_image_size"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.max_image_size</span></code></a></li>
@@ -15824,6 +16393,8 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.use_gpu"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.use_gpu</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.gpu_index"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.gpu_index</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.sift"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.sift</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.aliked"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.aliked</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.loma"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.loma</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.requires_rgb"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.requires_rgb()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.requires_opengl"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.requires_opengl()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractionOptions.eff_max_image_size"><code class="docutils literal notranslate"><span class="pre">FeatureExtractionOptions.eff_max_image_size()</span></code></a></li>
@@ -15834,6 +16405,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractor"><code class="docutils literal notranslate"><span class="pre">FeatureExtractor</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractor.is_supported"><code class="docutils literal notranslate"><span class="pre">FeatureExtractor.is_supported()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractor.create"><code class="docutils literal notranslate"><span class="pre">FeatureExtractor.create()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractor.extract"><code class="docutils literal notranslate"><span class="pre">FeatureExtractor.extract()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureExtractor.extract_from_uint8_array"><code class="docutils literal notranslate"><span class="pre">FeatureExtractor.extract_from_uint8_array()</span></code></a></li>
@@ -15857,11 +16429,83 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcherType.FLEXGLUE"><code class="docutils literal notranslate"><span class="pre">FeatureMatcherType.FLEXGLUE</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.min_cossim"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.min_cossim</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.max_ratio"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.max_ratio</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.cross_check"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.cross_check</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.model_path"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.BruteForceONNXMatchingOptions.todict"><code class="docutils literal notranslate"><span class="pre">BruteForceONNXMatchingOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.min_score"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.min_score</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.model_path"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LightGlueONNXMatchingOptions.todict"><code class="docutils literal notranslate"><span class="pre">LightGlueONNXMatchingOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.brute_force"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.brute_force</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.lightglue"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.lightglue</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.AlikedMatchingOptions.todict"><code class="docutils literal notranslate"><span class="pre">AlikedMatchingOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions.model_path"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions.model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions.model_path_bf16"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions.model_path_bf16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions.summary"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaVariantMatcherOptions.todict"><code class="docutils literal notranslate"><span class="pre">LomaVariantMatcherOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.min_score"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.min_score</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.use_bf16"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.use_bf16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.b"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.b</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.b128"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.b128</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.r"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.r</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.l"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.l</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.g"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.g</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.brute_force"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.brute_force</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.LomaMatchingOptions.todict"><code class="docutils literal notranslate"><span class="pre">LomaMatchingOptions.todict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.image_path"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.image_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.filter_threshold"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.filter_threshold</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.max_distance_px"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.max_distance_px</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.min_covisibility"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.min_covisibility</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.early_stop_decay"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.early_stop_decay</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.feature_cache_size"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.feature_cache_size</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.descriptor_model_path"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.descriptor_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.matcher_model_path"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.matcher_model_path</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.matcher_model_path_fp16"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.matcher_model_path_fp16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.use_fp16"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.use_fp16</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.num_workers_per_gpu"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.num_workers_per_gpu</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.num_inferences_per_gpu"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.num_inferences_per_gpu</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.check()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.mergedict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FlexGlueMatchingOptions.todict"><code class="docutils literal notranslate"><span class="pre">FlexGlueMatchingOptions.todict()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.max_ratio"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.max_ratio</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.max_distance"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.max_distance</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.cross_check"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.cross_check</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.cpu_brute_force_matcher"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.cpu_brute_force_matcher</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.lightglue"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.lightglue</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.check()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.summary()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.SiftMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">SiftMatchingOptions.mergedict()</span></code></a></li>
@@ -15879,6 +16523,9 @@ are part of a 3D point track. (int, default: 0)</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.rig_verification"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.rig_verification</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.skip_image_pairs_in_same_frame"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.skip_image_pairs_in_same_frame</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.sift"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.sift</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.aliked"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.aliked</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.loma"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.loma</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.flexglue"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.flexglue</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.check"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.check()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.summary"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.summary()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatchingOptions.mergedict"><code class="docutils literal notranslate"><span class="pre">FeatureMatchingOptions.mergedict()</span></code></a></li>
@@ -15886,6 +16533,7 @@ are part of a 3D point track. (int, default: 0)</p>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcher"><code class="docutils literal notranslate"><span class="pre">FeatureMatcher</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcher.is_supported"><code class="docutils literal notranslate"><span class="pre">FeatureMatcher.is_supported()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcher.create"><code class="docutils literal notranslate"><span class="pre">FeatureMatcher.create()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcher.match"><code class="docutils literal notranslate"><span class="pre">FeatureMatcher.match()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pycolmap.FeatureMatcher.match_guided"><code class="docutils literal notranslate"><span class="pre">FeatureMatcher.match_guided()</span></code></a></li>
@@ -17570,7 +18218,7 @@ are part of a 3D point track. (int, default: 0)</p>
     <div class="footer-items__center">
       
         <div class="footer-item">
-<p class="footer-version">COLMAP 4.3.0.dev0 | 1aec336 (2026-12-26)</p></div>
+<p class="footer-version">COLMAP 4.3.0.dev0 | 33ed259 (2026-12-26)</p></div>
       
     </div>
   
